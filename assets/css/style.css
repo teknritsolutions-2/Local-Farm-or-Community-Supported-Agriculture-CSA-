@@ -1,49 +1,25 @@
 
-   /*PURE FIELDS - MAIN STYLESHEET
-   =============================================================================
 
-   Project: Local Farm & Community Supported Agriculture (CSA) Website
-   Description: A responsive, accessible, and SEO-friendly website for organic farms
-   Version: 1.0.0
 
-   Table of Contents:
-   ------------------
-   1. CSS Variables & Base Styles
-   2. Common Components (Icons, Headings, Buttons, Cards, Lists, etc.)
-   3. Navigation Styles
-   4. Hero Section (Home Page 1)
-   5. About Section
-   6. Transparency/Tabs Section
-   7. Products Section
-   8. Testimonial Section
-   9. Home Page 2 Sections (Hero, Showcase, Products, Trust, Testimonials, Blog)
-   10. Footer Section
-   11. Loading States (Skeleton Loaders)
-   12. Responsive Styles
 
-================================================================================ */
-
-/* =============================================================================
-   1. CSS VARIABLES & BASE STYLES
-================================================================================ */
 
 :root {
-    /* Primary Color Palette */
+
     --primary: #31695A;
     --primary-light: #4a8b78;
     --primary-dark: #000000;
     --secondary: #4a8b78;
 
-    /* Black and White */
+
     --black: #000000;
     --white: #ffffff;
 
-    /* Footer Custom Colors */
+
     --bg: #efefef;
     --text: #3d4648;
     --heading: #1f2f2f;
 
-    /* Light Mode Colors */
+
     --bg-light: #ffffff;
     --bg-gray-light: #f3f4f6;
     --text-primary: #000000;
@@ -52,14 +28,14 @@
     --border-light: #e0e0e0;
     --card-light: #ffffff;
 
-    /* Secondary/Accent Background */
+
     --bg-secondary: #f4f2ee;
 
-    /* Transparency Section Background */
-    --transparency-bg-image: url("../../assets/images/Index page imgs/pexels-pixabay-265278.jpg");
+
+    --transparency-bg-image: url("../../assets/images/pexels-pixabay-265278.jpg");
     --transparency-overlay: rgba(0, 0, 0, 0.75);
 
-    /* Dark Mode Colors */
+
     --bg-dark: #0b0f14;
     --bg-gray-dark: #1a1a1a;
     --text-primary-dark: #ffffff;
@@ -69,16 +45,16 @@
     --card-dark: #1f2937;
     --heading-dark: #f9fafb;
 
-    /* Home Page 2 Specific Variables */
-    --hero-bg: #2d6f31;
-    --spacing-1: 0.5rem;   /* 8px */
-    --spacing-2: 1rem;     /* 16px */
-    --spacing-3: 1.5rem;   /* 24px */
-    --spacing-4: 2rem;     /* 32px */
-    --spacing-5: 3rem;     /* 48px */
-    --spacing-6: 4rem;     /* 64px */
 
-    /* Legacy spacing aliases for compatibility */
+    --hero-bg: #2d6f31;
+    --spacing-1: 0.5rem;
+    --spacing-2: 1rem;
+    --spacing-3: 1.5rem;
+    --spacing-4: 2rem;
+    --spacing-5: 3rem;
+    --spacing-6: 4rem;
+
+
     --spacing-sm: var(--spacing-1);
     --spacing-md: var(--spacing-2);
     --spacing-lg: var(--spacing-3);
@@ -86,7 +62,7 @@
     --spacing-2xl: var(--spacing-5);
     --spacing-3xl: var(--spacing-6);
 
-    /* Typography - Poppins for body, Lora for headings */
+
     --font-family: 'Poppins', sans-serif;
     --font-heading: 'Lora', serif;
     --font-size-xs: 0.75rem;
@@ -100,20 +76,20 @@
     --font-size-5xl: 3rem;
     --font-size-6xl: 3.75rem;
 
-    /* Border Radius */
+
     --radius-sm: 0.25rem;
     --radius-md: 0.5rem;
     --radius-lg: 0.75rem;
     --radius-xl: 1rem;
     --radius-full: 9999px;
 
-    /* Transitions */
+
     --transition-fast: 150ms ease;
     --transition-base: 250ms ease;
     --transition-slow: 350ms ease;
 }
 
-/* Reset & Base Styles */
+
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
@@ -184,13 +160,9 @@ button {
     padding: 0 1.25rem;
 }
 
-/* =============================================================================
-   2. COMMON COMPONENTS
-================================================================================ */
 
-/* ----------------------------------------
-   2.1 Accessibility: Skip Link
----------------------------------------- */
+
+
 .skip-link {
     position: fixed;
     top: 0;
@@ -211,13 +183,13 @@ button {
     outline-offset: 2px;
 }
 
-/* Focus styles for accessibility */
+
 *:focus-visible {
     outline: 2px solid var(--primary);
     outline-offset: 2px;
 }
 
-/* Reduced motion for accessibility */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -229,9 +201,7 @@ button {
     }
 }
 
-/* ----------------------------------------
-   2.2 Shared Motion Layer
----------------------------------------- */
+
 @keyframes soft-rise-in {
     from {
         opacity: 0;
@@ -484,9 +454,7 @@ button {
     }
 }
 
-/* ----------------------------------------
-   2.1 Icon Styles
----------------------------------------- */
+
 .icon {
     display: inline-flex;
     align-items: center;
@@ -518,7 +486,7 @@ button {
     font-size: 3rem;
 }
 
-/* Icon wrapper for circular backgrounds */
+
 .icon-wrap {
     display: flex;
     align-items: center;
@@ -545,9 +513,7 @@ button {
     color: var(--primary);
 }
 
-/* ----------------------------------------
-   2.2 Heading Styles
----------------------------------------- */
+
 .heading {
     font-family: var(--font-heading);
     font-weight: 700;
@@ -588,9 +554,7 @@ button {
     color: var(--text-muted);
 }
 
-/* ----------------------------------------
-   2.3 Text Styles
----------------------------------------- */
+
 .text {
     font-size: var(--font-size-base);
     line-height: 1.8;
@@ -617,9 +581,7 @@ button {
     text-align: center;
 }
 
-/* ----------------------------------------
-   2.4 Button Styles
----------------------------------------- */
+
 .btn {
     display: inline-flex;
     align-items: center;
@@ -677,9 +639,7 @@ button {
     font-size: var(--font-size-lg);
 }
 
-/* ----------------------------------------
-   2.5 Card Styles
----------------------------------------- */
+
 .card {
     position: relative;
     background-color: var(--card-light);
@@ -711,9 +671,7 @@ button {
     line-height: 1.8;
 }
 
-/* ----------------------------------------
-   2.6 Badge/Eyebrow Styles
----------------------------------------- */
+
 .badge {
     display: inline-flex;
     align-items: center;
@@ -743,9 +701,7 @@ button {
     color: var(--text-muted);
 }
 
-/* ----------------------------------------
-   2.7 List Styles
----------------------------------------- */
+
 .list {
     margin-bottom: 2rem;
 }
@@ -769,9 +725,7 @@ button {
     color: var(--primary);
 }
 
-/* ----------------------------------------
-   2.8 Divider Styles
----------------------------------------- */
+
 .divider {
     width: 100%;
     height: 1px;
@@ -787,9 +741,7 @@ button {
     height: 2px;
 }
 
-/* ----------------------------------------
-   2.9 Overlay Styles
----------------------------------------- */
+
 .overlay {
     position: absolute;
     inset: 0;
@@ -808,9 +760,7 @@ button {
     background-color: rgba(0, 0, 0, 0.6);
 }
 
-/* ----------------------------------------
-   2.10 Section Styles
----------------------------------------- */
+
 .section {
     padding: 5rem 0;
 }
@@ -823,9 +773,7 @@ button {
     padding: 8rem 0;
 }
 
-/* ----------------------------------------
-   2.11 Grid Layout Helpers
----------------------------------------- */
+
 .grid-2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -839,9 +787,7 @@ button {
     gap: 2rem;
 }
 
-/* ----------------------------------------
-   2.12 Flexbox Helpers
----------------------------------------- */
+
 .flex {
     display: flex;
 }
@@ -879,9 +825,7 @@ button {
     gap: 2rem;
 }
 
-/* =============================================================================
-   3. NAVIGATION STYLES
-================================================================================ */
+
 
 .site-nav {
     position: fixed;
@@ -907,7 +851,7 @@ button {
     gap: 1rem;
 }
 
-/* Logo Styles */
+
 .nav-logo {
     display: flex;
     align-items: center;
@@ -940,7 +884,7 @@ button {
     white-space: nowrap;
 }
 
-/* Desktop Menu */
+
 .desktop-menu {
     display: flex;
     align-items: center;
@@ -968,7 +912,7 @@ button {
     margin-left: 0.25rem;
 }
 
-/* Dropdown Menu */
+
 .dropdown {
     position: relative;
 }
@@ -1018,7 +962,7 @@ button {
     color: var(--primary);
 }
 
-/* Nav Actions */
+
 .nav-actions {
     display: flex;
     align-items: center;
@@ -1101,7 +1045,7 @@ button {
     transform: translateY(-1px);
 }
 
-/* Cart Styles */
+
 .nav-cart {
     display: flex;
     align-items: center;
@@ -1125,7 +1069,7 @@ button {
     display: none;
 }
 
-/* Mobile Menu */
+
 .mobile-menu {
     position: absolute;
     top: 100%;
@@ -1222,18 +1166,16 @@ button {
     color: var(--primary);
 }
 
-/* =============================================================================
-   3.1 NAVIGATION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .nav-container {
         max-width: 1400px;
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .nav-container {
         padding: 0.875rem 1rem;
@@ -1296,14 +1238,14 @@ button {
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .nav-actions {
         gap: 0;
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .nav-container {
         padding: 0.75rem 1rem;
@@ -1337,7 +1279,7 @@ button {
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .nav-container {
         padding: 0.625rem 0.875rem;
@@ -1363,13 +1305,9 @@ button {
 
 }
 
-/*=============================================================================
-      HOME PAGE 1 CSS
-===============================================================================*/
 
-/* ----------------------------------------
-   Home Page 1 Base Hook
----------------------------------------- */
+
+
 .index-page {
     --home-bg-top: #f6f0e6;
     --home-bg-bottom: #efe5d7;
@@ -1392,9 +1330,7 @@ button {
         linear-gradient(180deg, var(--home-bg-top) 0%, #fcfaf5 24%, #ffffff 58%, var(--home-bg-bottom) 100%);
 }
 
-/* =============================================================================
-   4. HERO SECTION
-================================================================================ */
+
 
 .hero-section-new {
     position: relative;
@@ -1655,11 +1591,9 @@ html.dark .index-page :is(
     transform: translateY(-6px) scale(1.04);
 }
 
-/* =============================================================================
-   4.1 HERO SECTION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .hero-section-new .hero-container {
         max-width: 1400px;
@@ -1674,7 +1608,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .hero-section-new .hero-title-new {
         font-size: var(--font-size-4xl);
@@ -1685,7 +1619,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .hero-section-new {
         min-height: 80vh;
@@ -1713,7 +1647,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .hero-section-new {
         min-height: 70vh;
@@ -1742,7 +1676,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .hero-section-new {
         min-height: 65vh;
@@ -1763,9 +1697,7 @@ html.dark .index-page :is(
     }
 }
 
-/* =============================================================================
-   5. ABOUT SECTION
-================================================================================ */
+
 
 .about-section {
     padding: 8rem 0;
@@ -1942,18 +1874,16 @@ html.dark .index-page :is(
     transform: translateY(-6px) scale(1.04);
 }
 
-/* =============================================================================
-   5.1 ABOUT SECTION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .about-section .container {
         max-width: 1400px;
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .about-section {
         padding: 6.5rem 0;
@@ -2002,7 +1932,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .about-section {
         padding: 6rem 0;
@@ -2028,7 +1958,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .about-section {
         padding: 5rem 0;
@@ -2073,7 +2003,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .about-section .about-images {
         width: 100%;
@@ -2104,9 +2034,7 @@ html.dark .index-page :is(
     }
 }
 
-/* =============================================================================
-   6. TRANSPARENCY/TABS SECTION
-================================================================================ */
+
 
 .transparency-section {
     position: relative;
@@ -2350,18 +2278,16 @@ html.dark .index-page :is(
     transform: translateY(-6px) scale(1.04);
 }
 
-/* =============================================================================
-   6.1 TRANSPARENCY SECTION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .transparency-section .container {
         max-width: 1400px;
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .transparency-section .transparency-header {
         grid-template-columns: 1fr;
@@ -2377,7 +2303,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .transparency-section {
         padding: 6rem 0;
@@ -2418,7 +2344,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .transparency-section {
         padding: 5rem 0;
@@ -2454,7 +2380,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .transparency-section .transparency-title {
         font-size: var(--home-section-title-size);
@@ -2477,12 +2403,10 @@ html.dark .index-page :is(
     }
 }
 
-/* =============================================================================
-   7. PRODUCTS SECTION
-================================================================================ */
+
 
 .products-showcase {
-  /* Background image for the products section */
+
   --products-bg-image: none;
   --products-bg: transparent;
   --products-text: var(--home-copy);
@@ -2850,11 +2774,9 @@ html.dark .index-page :is(
   transition-delay: 0s;
 }
 
-/* =============================================================================
-   7.1 PRODUCTS SECTION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .products-showcase__container {
         max-width: 1400px;
@@ -2865,7 +2787,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .products-showcase__layout {
         grid-template-columns: 1fr 1fr;
@@ -2889,7 +2811,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .products-showcase {
         padding: 6rem 0;
@@ -2955,7 +2877,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .products-showcase {
         padding: 5rem 0;
@@ -3006,7 +2928,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .products-showcase {
         padding: 4.5rem 0;
@@ -3028,9 +2950,7 @@ html.dark .index-page :is(
     }
 }
 
-/* =============================================================================
-   7.5 MEMBERSHIP SECTION
-================================================================================ */
+
 
 .membership-section {
     padding: 7.5rem 30px;
@@ -3140,22 +3060,22 @@ html.dark .index-page :is(
 }
 
 .membership-card:nth-child(1) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-selection.jpg");
+    background-image: url("../../assets/images/home-membership-selection.jpg");
     background-position: center;
 }
 
 .membership-card:nth-child(2) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-delivery.jpg");
+    background-image: url("../../assets/images/home-membership-delivery.jpg");
     background-position: center;
 }
 
 .membership-card:nth-child(3) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-harvest.jpg");
+    background-image: url("../../assets/images/home-membership-harvest.jpg");
     background-position: center;
 }
 
 .membership-card:nth-child(4) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-dashboard.jpg");
+    background-image: url("../../assets/images/home-membership-dashboard.jpg");
     background-position: center;
 }
 
@@ -3213,9 +3133,7 @@ html.dark .index-page :is(
     margin: 0;
 }
 
-/* =============================================================================
-   7.5.1 MEMBERSHIP SECTION RESPONSIVE STYLES
-   ============================================================================= */
+
 
 @media (max-width: 1199px) {
     .membership-section__grid {
@@ -3261,9 +3179,7 @@ html.dark .index-page :is(
     }
 }
 
-/* =============================================================================
-   8. TESTIMONIAL SECTION
-================================================================================ */
+
 
 .testimonial-section {
     padding: 8.5rem 0;
@@ -3283,7 +3199,7 @@ html.dark .index-page :is(
     line-height: 1.08;
 }
 
-/* Slider */
+
 .testimonial-slider {
     position: relative;
     overflow: hidden;
@@ -3305,7 +3221,7 @@ html.dark .index-page :is(
     opacity: 1;
 }
 
-/* Slide Inner Layout */
+
 .testimonial-slide-inner {
     display: grid;
     grid-template-columns: auto 1fr;
@@ -3318,7 +3234,7 @@ html.dark .index-page :is(
     box-shadow: var(--home-shadow);
 }
 
-/* Avatar with Quote Circle */
+
 .testimonial-avatar-wrapper {
     position: relative;
     width: 150px;
@@ -3367,7 +3283,7 @@ html.dark .index-page :is(
     transform-origin: center center;
 }
 
-/* Content Area */
+
 .testimonial-content {
     flex: 1;
     padding: 1rem 1.5rem;
@@ -3410,7 +3326,7 @@ html.dark .index-page :is(
         letter-spacing var(--transition-base);
 }
 
-/* Arrow Buttons */
+
 .testimonial-arrows {
     display: flex;
     align-items: center;
@@ -3443,7 +3359,7 @@ html.dark .index-page :is(
     font-size: 1.5rem;
 }
 
-/* Divider */
+
 .testimonial-divider {
     width: 100%;
     height: 1px;
@@ -3451,7 +3367,7 @@ html.dark .index-page :is(
     margin-bottom: 1.5rem;
 }
 
-/* Quote Text */
+
 .testimonial-quote {
     font-family: var(--font-family);
     font-size: var(--font-size-lg);
@@ -3495,11 +3411,9 @@ html.dark .index-page :is(
     transform: translateY(-6px) scale(1.04);
 }
 
-/* =============================================================================
-   8.1 TESTIMONIAL SECTION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .testimonial-section .container {
         max-width: 1400px;
@@ -3510,7 +3424,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .testimonial-slide-inner {
         gap: 2rem;
@@ -3527,7 +3441,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .testimonial-section {
         padding: 6rem 0;
@@ -3568,7 +3482,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .testimonial-section {
         padding: 5rem 0;
@@ -3609,7 +3523,7 @@ html.dark .index-page :is(
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .testimonial-heading {
         font-size: var(--home-section-title-size);
@@ -3628,16 +3542,10 @@ html.dark .index-page :is(
     }
 }
 
-/* =============================================================================
-   HOME PAGE 2
-   =============================================================================
-   Shared-file safe styles for Home Page 2.
-   Everything is scoped to `.home-page-2` so it does not override the
-   navbar, footer, or Home Page 1 components in the common stylesheet.
-================================================================================ */
+
 
 .home-page-2 {
-  /* Use main CSS variables for consistency */
+
   --hp2-hero-bg: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 48%, var(--primary-light) 100%);
   --hp2-surface: var(--bg-light);
   --hp2-card: var(--card-light);
@@ -3658,7 +3566,7 @@ html.dark .index-page :is(
 }
 
 html.dark .home-page-2 {
-  /* Use default dark mode variables from dark-mode.css */
+
   --hp2-surface: var(--bg-dark);
   --hp2-card: var(--card-dark);
   --hp2-card-soft: var(--bg-gray-dark);
@@ -3849,7 +3757,7 @@ html.dark .home-page-2 {
     color: var(--hp2-accent);
 }
 
-/* Hero section eyebrow - always light colored for visibility */
+
 .home-page-2 .farm-hero .eyebrow {
     color: rgba(255, 255, 255, 0.9);
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
@@ -4072,7 +3980,7 @@ html.dark .home-page-2 {
     margin-top: 0;
 }
 
-/* Home Page 2: CSA catalog cards */
+
 .home-page-2 .products-catalog {
     width: 100%;
 }
@@ -4241,9 +4149,9 @@ html.dark .home-page-2 .products-section .catalog-card-label {
     color: #e7cf98;
 }
 
-/* Products section background image */
+
 .home-page-2 .products-section {
-    background-image: url("../../assets/images/Home-page-2 imgs/pexels-quang-nguyen-vinh-222549-6871919.jpg");
+    background-image: url("../../assets/images/pexels-quang-nguyen-vinh-222549-6871919.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -4840,13 +4748,9 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
 }
 
 
-/*===============================================================================
-    ABOUT PAGE CSS
-================================================================================*/
 
-/* ----------------------------------------
-   About Page Tokens and Base Surface
----------------------------------------- */
+
+
 .about-page {
     --about-bg-top: #f7f1e7;
     --about-bg-bottom: #eee4d6;
@@ -4909,9 +4813,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     padding: 0 0 110px;
 }
 
-/* ----------------------------------------
-   Shared Section Chrome
----------------------------------------- */
+
 .about-page .about-eyebrow,
 .about-page .quality-badge,
 .about-page .process-eyebrow {
@@ -4967,9 +4869,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     color: var(--about-copy);
 }
 
-/* ----------------------------------------
-   Story Section
----------------------------------------- */
+
 .about-page .story-intro {
     display: grid;
     grid-template-columns: minmax(0, 1.25fr) minmax(260px, 0.75fr);
@@ -5064,9 +4964,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     font-weight: 600;
 }
 
-/* ----------------------------------------
-   Quality Section
----------------------------------------- */
+
 .about-page .quality-container {
     text-align: center;
 }
@@ -5182,9 +5080,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     height: 22px;
 }
 
-/* ----------------------------------------
-   Team Section
----------------------------------------- */
+
 .about-page .farm-experts-title {
     margin: 0;
     font-size: clamp(2.2rem, 3.8vw, 4rem);
@@ -5285,9 +5181,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     color: var(--white);
 }
 
-/* ----------------------------------------
-   Process Section
----------------------------------------- */
+
 .about-page .process-header {
     display: grid;
     grid-template-columns: minmax(0, 1.1fr) auto;
@@ -5378,9 +5272,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     line-height: 1.8;
 }
 
-/* ----------------------------------------
-   Contact Section
----------------------------------------- */
+
 .about-page .farm-contact {
     padding-bottom: 2rem;
 }
@@ -5484,9 +5376,7 @@ html[dir="rtl"] .home-page-2 .featured-article__link::after {
     font-size: 1.1rem;
 }
 
-/* ----------------------------------------
-   Dark Mode Overrides
----------------------------------------- */
+
 html.dark .about-page {
     --about-bg-top: #0f1412;
     --about-bg-bottom: #101816;
@@ -5512,9 +5402,7 @@ html.dark .about-page .about-main::after {
     background: rgba(74, 139, 120, 0.08);
 }
 
-/* ----------------------------------------
-   Responsive Layout
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .about-page .story-media,
     .about-page .farm-contact__inner {
@@ -5638,13 +5526,9 @@ html.dark .about-page .about-main::after {
     }
 }
 
-/*===============================================================================
-    PRODUCTS PAGE CSS
-================================================================================*/
 
-/* ----------------------------------------
-   Products Page Tokens and Base Surface
----------------------------------------- */
+
+
 .products-page {
     --catalog-bg-top: #f7f1e7;
     --catalog-bg-bottom: #efe6d9;
@@ -5660,7 +5544,7 @@ html.dark .about-page .about-main::after {
     background-color: var(--bg-light);
 }
 
-/* Decorative page background and shared content width */
+
 .products-page .csa-catalog {
     position: relative;
     overflow: hidden;
@@ -5704,9 +5588,7 @@ html.dark .about-page .about-main::after {
     padding: 0 0 110px;
 }
 
-/* ----------------------------------------
-   Shared Section Chrome
----------------------------------------- */
+
 .products-page .catalog-eyebrow {
     display: inline-flex;
     align-items: center;
@@ -5833,9 +5715,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     transform: translateX(-3px);
 }
 
-/* ----------------------------------------
-   Hero Section Layout
----------------------------------------- */
+
 .products-page .catalog-hero {
     padding: 0 0 110px;
 }
@@ -5993,9 +5873,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     color: var(--catalog-copy);
 }
 
-/* ----------------------------------------
-   Plan Card Grid
----------------------------------------- */
+
 .products-page .catalog-plan-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -6138,9 +6016,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     color: var(--white);
 }
 
-/* ----------------------------------------
-   What's Included Sample Box
----------------------------------------- */
+
 .products-page .catalog-included__grid {
     display: grid;
     grid-template-columns: minmax(280px, 0.88fr) minmax(0, 1.12fr);
@@ -6236,9 +6112,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     align-items: center;
 }
 
-/* ----------------------------------------
-   Seasonal Availability
----------------------------------------- */
+
 .products-page .catalog-side-note {
     padding: 1.35rem;
     border: 1px solid var(--catalog-border);
@@ -6301,19 +6175,19 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
 }
 
 .products-page .catalog-season-card:nth-child(1) {
-    background-image: url("../../assets/images/Products imgs/pexels-liisbet-luup-121486327-34599045.jpg");
+    background-image: url("../../assets/images/pexels-liisbet-luup-121486327-34599045.jpg");
 }
 
 .products-page .catalog-season-card:nth-child(2) {
-    background-image: url("../../assets/images/Products imgs/pexels-josh-hild-1270765-17564944.jpg");
+    background-image: url("../../assets/images/pexels-josh-hild-1270765-17564944.jpg");
 }
 
 .products-page .catalog-season-card:nth-child(3) {
-    background-image: url("../../assets/images/Products imgs/pexels-nc-farm-bureau-mark-2255920.jpg");
+    background-image: url("../../assets/images/pexels-nc-farm-bureau-mark-2255920.jpg");
 }
 
 .products-page .catalog-season-card:nth-child(4) {
-    background-image: url("../../assets/images/Products imgs/pexels-liisbet-luup-121486327-34599045.jpg");
+    background-image: url("../../assets/images/pexels-liisbet-luup-121486327-34599045.jpg");
 }
 
 .products-page .catalog-season-card h3 {
@@ -6332,9 +6206,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     box-shadow: 0 26px 54px rgba(24, 49, 38, 0.16);
 }
 
-/* ----------------------------------------
-   Delivery Info and Subscription Workflow
----------------------------------------- */
+
 .products-page .catalog-operations__grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -6414,9 +6286,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     font-size: 1.05rem;
 }
 
-/* ----------------------------------------
-   Add-ons
----------------------------------------- */
+
 .products-page .catalog-addon-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -6464,9 +6334,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     white-space: nowrap;
 }
 
-/* ----------------------------------------
-   Sourcing Story
----------------------------------------- */
+
 .products-page .catalog-story__grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
@@ -6571,9 +6439,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     font-size: 0.96rem;
 }
 
-/* ----------------------------------------
-   FAQ Accordion
----------------------------------------- */
+
 .products-page .catalog-faq-list {
     max-width: 920px;
     margin: 0 auto;
@@ -6623,9 +6489,7 @@ html[dir="rtl"] .products-page .catalog-text-link:hover::after {
     text-align: start;
 }
 
-/* ----------------------------------------
-   Dark Mode Overrides
----------------------------------------- */
+
 html.dark .products-page {
     --catalog-bg-top: #0e1412;
     --catalog-bg-bottom: #101715;
@@ -6683,9 +6547,7 @@ html.dark .products-page .catalog-plan-card--featured {
     background-image: linear-gradient(160deg, #2f6e5d 0%, #142720 100%);
 }
 
-/* ----------------------------------------
-   Responsive Layout Adjustments
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .products-page .catalog-hero__grid,
     .products-page .catalog-included__grid,
@@ -6836,13 +6698,9 @@ html.dark .products-page .catalog-plan-card--featured {
     }
 }
 
-/*===============================================================================
-    PRODUCT DETAILS PAGE CSS
-================================================================================*/
 
-/* ----------------------------------------
-   Product Details Tokens and Base Surface
----------------------------------------- */
+
+
 .product-details-page {
     --detail-bg-top: #f8f2e8;
     --detail-bg-bottom: #efe4d5;
@@ -6858,7 +6716,7 @@ html.dark .products-page .catalog-plan-card--featured {
     background-color: var(--bg-light);
 }
 
-/* Decorative background and shared page width */
+
 .product-details-page .product-detail-main {
     position: relative;
     padding-top: 112px;
@@ -6902,9 +6760,7 @@ html.dark .products-page .catalog-plan-card--featured {
     padding: 0 0 110px;
 }
 
-/* ----------------------------------------
-   Shared Typographic and Card Utilities
----------------------------------------- */
+
 .product-details-page .product-detail-eyebrow {
     display: inline-flex;
     align-items: center;
@@ -7014,9 +6870,7 @@ html.dark .products-page .catalog-plan-card--featured {
     border-color: rgba(49, 105, 90, 0.24);
 }
 
-/* ----------------------------------------
-   Hero Layout and Purchase Summary
----------------------------------------- */
+
 .product-details-page .product-detail-hero {
     padding: 0 0 110px;
 }
@@ -7191,9 +7045,7 @@ html.dark .products-page .catalog-plan-card--featured {
     background: var(--primary);
 }
 
-/* ----------------------------------------
-   Plan Overview and Included Content
----------------------------------------- */
+
 .product-details-page .product-detail-overview__grid,
 .product-details-page .product-detail-included__grid {
     display: grid;
@@ -7305,9 +7157,7 @@ html.dark .products-page .catalog-plan-card--featured {
     margin-top: 1rem;
 }
 
-/* ----------------------------------------
-   Seasonal Tabs
----------------------------------------- */
+
 .product-details-page .product-detail-season-tabs {
     display: flex;
     flex-direction: column;
@@ -7378,9 +7228,7 @@ html.dark .products-page .catalog-plan-card--featured {
     line-height: 1.1;
 }
 
-/* ----------------------------------------
-   Subscription Details and Policy
----------------------------------------- */
+
 .product-details-page .product-detail-logistics__grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -7441,9 +7289,7 @@ html.dark .products-page .catalog-plan-card--featured {
     color: var(--detail-copy);
 }
 
-/* ----------------------------------------
-   Add-ons
----------------------------------------- */
+
 .product-details-page .product-detail-addon-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -7491,9 +7337,7 @@ html.dark .products-page .catalog-plan-card--featured {
     white-space: nowrap;
 }
 
-/* ----------------------------------------
-   Farm Source and Freshness
----------------------------------------- */
+
 .product-details-page .product-detail-source__grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
@@ -7569,9 +7413,7 @@ html.dark .products-page .catalog-plan-card--featured {
     font-size: 0.95rem;
 }
 
-/* ----------------------------------------
-   FAQ
----------------------------------------- */
+
 .product-details-page .product-detail-faq-list {
     max-width: 960px;
     margin: 0 auto;
@@ -7621,9 +7463,7 @@ html.dark .products-page .catalog-plan-card--featured {
     text-align: start;
 }
 
-/* ----------------------------------------
-   Dark Mode Overrides
----------------------------------------- */
+
 html.dark .product-details-page {
     --detail-bg-top: #0f1412;
     --detail-bg-bottom: #101715;
@@ -7667,9 +7507,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     color: var(--white);
 }
 
-/* ----------------------------------------
-   Responsive Layout
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .product-details-page .product-detail-hero__grid,
     .product-details-page .product-detail-overview__grid,
@@ -7829,12 +7667,8 @@ html.dark .product-details-page .product-detail-season-tab:hover {
 
 
 
-/*===============================================================================
-    FOOTER COMMON SECTION
-================================================================================*/
-/* =============================================================================
-   9. FOOTER SECTION
-================================================================================ */
+
+
 
 .farm-footer {
     background: linear-gradient(135deg, #0f1d16 0%, #1f4237 42%, #31695a 68%, #7abf9c 100%);
@@ -8088,7 +7922,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     background-color: var(--secondary);
 }
 
-/* Form Validation Error Styles */
+
 .form-group {
     display: flex;
     flex-direction: column;
@@ -8112,7 +7946,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     border-color: #51cf66;
 }
 
-/* Success message */
+
 .form-success {
     color: #51cf66;
     font-size: var(--font-size-sm);
@@ -8123,11 +7957,9 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     text-align: center;
 }
 
-/* =============================================================================
-   9.1 FOOTER SECTION RESPONSIVE STYLES
-   ============================================================================= */
 
-/* Desktop Large (1200px+) */
+
+
 @media (min-width: 1200px) {
     .farm-footer-inner {
         grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
@@ -8135,7 +7967,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* Desktop (992px - 1199px) */
+
 @media (max-width: 1199px) {
     .farm-footer-inner {
         grid-template-columns: repeat(2, 1fr);
@@ -8143,7 +7975,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* Tablet (768px - 991px) */
+
 @media (max-width: 991px) {
     .farm-footer {
         padding: 90px 24px 155px;
@@ -8165,7 +7997,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* Mobile (480px - 767px) */
+
 @media (max-width: 767px) {
     .farm-footer {
         padding: 80px 20px 130px;
@@ -8211,7 +8043,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
         flex-direction: column;
     }
 
-    /* Newsletter form - Mobile styles */
+
     .newsletter-form {
         flex-direction: row;
         max-width: 100%;
@@ -8241,7 +8073,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* Mobile Small (below 480px) */
+
 @media (max-width: 480px) {
     .farm-footer {
         padding: 40px 16px 80px;
@@ -8277,24 +8109,12 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* =============================================================================
-   10. LOADING STATES (SKELETON LOADERS)
-================================================================================ */
 
-/* -----------------------------------------------------------------------------
-   Skeleton Loader Base Styles
-   -----------------------------------------------------------------------------
-   Use these classes to create placeholder loading animations for content
-   that is being loaded asynchronously.
 
-   Usage:
-   <div class="skeleton skeleton-text"></div>
-   <div class="skeleton skeleton-image"></div>
-   <div class="skeleton skeleton-card"></div>
------------------------------------------------------------------------------- */
+
 
 .skeleton {
-    /* Base skeleton styles - animated placeholder */
+
     background: linear-gradient(
         90deg,
         var(--bg-gray-light) 25%,
@@ -8306,7 +8126,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     border-radius: var(--radius-md);
 }
 
-/* Keyframes for shimmer animation */
+
 @keyframes skeleton-shimmer {
     0% {
         background-position: 200% 0;
@@ -8316,7 +8136,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* Reduced motion - disable skeleton animation */
+
 @media (prefers-reduced-motion: reduce) {
     .skeleton {
         animation: none;
@@ -8324,11 +8144,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Text Variants
-   -----------------------------------------------------------------------------
-   These create placeholder lines of text in various sizes.
------------------------------------------------------------------------------- */
+
 
 .skeleton-text {
     height: 1em;
@@ -8350,7 +8166,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     width: 70%;
 }
 
-/* Multiple lines for paragraphs */
+
 .skeleton-paragraph {
     display: flex;
     flex-direction: column;
@@ -8362,11 +8178,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
 .skeleton-paragraph .skeleton-text:nth-child(3) { width: 88%; }
 .skeleton-paragraph .skeleton-text:nth-child(4) { width: 92%; }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Image
-   -----------------------------------------------------------------------------
-   Placeholder for images with various aspect ratios.
------------------------------------------------------------------------------- */
+
 
 .skeleton-image {
     width: 100%;
@@ -8383,11 +8195,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     aspect-ratio: 3 / 4;
 }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Card
-   -----------------------------------------------------------------------------
-   Placeholder for product cards, blog cards, etc.
------------------------------------------------------------------------------- */
+
 
 .skeleton-card {
     padding: 1.5rem;
@@ -8419,11 +8227,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     width: 60%;
 }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Button
-   -----------------------------------------------------------------------------
-   Placeholder for buttons.
------------------------------------------------------------------------------- */
+
 
 .skeleton-button {
     display: inline-block;
@@ -8432,11 +8236,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     border-radius: var(--radius-full);
 }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Avatar
-   -----------------------------------------------------------------------------
-   Placeholder for user avatars.
------------------------------------------------------------------------------- */
+
 
 .skeleton-avatar {
     width: 80px;
@@ -8456,11 +8256,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     border-radius: 50%;
 }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Navigation Item
-   -----------------------------------------------------------------------------
-   Placeholder for navigation menus.
------------------------------------------------------------------------------- */
+
 
 .skeleton-nav-item {
     height: 1.5rem;
@@ -8472,11 +8268,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     width: 80px;
 }
 
-/* -----------------------------------------------------------------------------
-   Skeleton Grid Layout
-   -----------------------------------------------------------------------------
-   Use these for loading multiple items in a grid.
------------------------------------------------------------------------------- */
+
 
 .skeleton-grid {
     display: grid;
@@ -8503,11 +8295,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     }
 }
 
-/* -----------------------------------------------------------------------------
-   Loading Spinner
-   -----------------------------------------------------------------------------
-   Alternative to skeleton loaders - a simple spinner.
------------------------------------------------------------------------------- */
+
 
 .loading-spinner {
     display: inline-block;
@@ -8537,7 +8325,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     border-width: 4px;
 }
 
-/* Center spinner container */
+
 .loading-container {
     display: flex;
     align-items: center;
@@ -8546,13 +8334,9 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     min-height: 200px;
 }
 
-/* =============================================================================
-   BLOG PAGE CSS
-================================================================================ */
 
-/* ----------------------------------------
-   Blog Utility
----------------------------------------- */
+
+
 .sr-only {
     position: absolute;
     width: 1px;
@@ -8565,9 +8349,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     border: 0;
 }
 
-/* ----------------------------------------
-   Blog Page Surface and Shared Layout
----------------------------------------- */
+
 .blog-page {
     --blog-bg-top: #f6f0e6;
     --blog-bg-bottom: #efe5d6;
@@ -8675,9 +8457,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     line-height: 1.7;
 }
 
-/* ----------------------------------------
-   Blog Hero
----------------------------------------- */
+
 .blog-page .blog-hero__grid {
     display: grid;
     grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
@@ -8738,9 +8518,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     line-height: 1.12;
 }
 
-/* ----------------------------------------
-   Featured Post and Filters
----------------------------------------- */
+
 .blog-page .blog-featured-card {
     display: grid;
     grid-template-columns: minmax(320px, 0.88fr) minmax(0, 1.12fr);
@@ -8867,9 +8645,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     transform: translateY(-2px);
 }
 
-/* ----------------------------------------
-   Latest Grid
----------------------------------------- */
+
 .blog-page .blog-post-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -8921,9 +8697,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     line-height: 1.15;
 }
 
-/* ----------------------------------------
-   Supporting Editorial Sections
----------------------------------------- */
+
 .blog-page .blog-duo__grid,
 .blog-page .blog-education__grid,
 .blog-page .blog-cta__grid {
@@ -9024,9 +8798,7 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     transform: translateY(-2px);
 }
 
-/* ----------------------------------------
-   Home Page 1 Blog Preview
----------------------------------------- */
+
 .home-blog-section {
     padding: 0 30px 7rem;
     background:
@@ -9099,18 +8871,14 @@ html.dark .product-details-page .product-detail-season-tab:hover {
     background: var(--primary-light);
 }
 
-/* ----------------------------------------
-   Blog Motion Reset
----------------------------------------- */
+
 .blog-reveal {
     opacity: 1;
     transform: none;
     transition: none;
 }
 
-/* ----------------------------------------
-   Blog Dark Mode
----------------------------------------- */
+
 html.dark .blog-page {
     --blog-bg-top: #0e1613;
     --blog-bg-bottom: #13201b;
@@ -9165,9 +8933,7 @@ html.dark .home-blog-card__tag {
     color: #e7cf98;
 }
 
-/* ----------------------------------------
-   Blog Responsive Styles
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .blog-page .blog-featured-card,
     .blog-page .blog-duo__grid,
@@ -9256,16 +9022,9 @@ html.dark .home-blog-card__tag {
     }
 }
 
-/* ==========================================================================
-   BLOG DETAILS PAGE STYLES
-   ==========================================================================
-   Purpose: Reusable article detail page styling for full journal posts
-   Scope: .blog-detail-page and .blog-detail selectors only
-============================================================================ */
 
-/* ----------------------------------------
-   Blog Details Base Layout
----------------------------------------- */
+
+
 .blog-detail-page {
     --blog-detail-bg-top: #f6f0e6;
     --blog-detail-bg-bottom: #efe5d7;
@@ -9327,9 +9086,7 @@ html.dark .home-blog-card__tag {
     text-decoration: none;
 }
 
-/* ----------------------------------------
-   Blog Details Hero
----------------------------------------- */
+
 .blog-detail-page .blog-detail-hero__grid {
     display: grid;
     grid-template-columns: minmax(0, 0.92fr) minmax(360px, 1.08fr);
@@ -9411,9 +9168,7 @@ html.dark .home-blog-card__tag {
     object-fit: cover;
 }
 
-/* ----------------------------------------
-   Blog Details Story Layout
----------------------------------------- */
+
 .blog-detail-page .blog-detail-layout {
     display: grid;
     grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
@@ -9589,9 +9344,7 @@ html.dark .home-blog-card__tag {
     margin-top: 1rem;
 }
 
-/* ----------------------------------------
-   Blog Details Related Posts
----------------------------------------- */
+
 .blog-detail-page .blog-detail-section-heading {
     display: grid;
     grid-template-columns: minmax(0, 1fr) max-content;
@@ -9633,9 +9386,7 @@ html.dark .home-blog-card__tag {
     text-decoration: none;
 }
 
-/* ----------------------------------------
-   Blog Details CTA
----------------------------------------- */
+
 .blog-detail-page .blog-detail-cta__inner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) max-content;
@@ -9651,9 +9402,7 @@ html.dark .home-blog-card__tag {
     gap: 0.75rem;
 }
 
-/* ----------------------------------------
-   Blog Details Dark Mode
----------------------------------------- */
+
 html.dark .blog-detail-page {
     --blog-detail-bg-top: #0e1613;
     --blog-detail-bg-bottom: #13201b;
@@ -9686,9 +9435,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     background: linear-gradient(180deg, rgba(49, 105, 90, 0.2) 0%, rgba(18, 27, 24, 0.92) 100%);
 }
 
-/* ----------------------------------------
-   Blog Details Responsive Styles
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .blog-detail-page .blog-detail-hero__grid,
     .blog-detail-page .blog-detail-layout,
@@ -9745,9 +9492,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     }
 }
 
-/* ----------------------------------------
-   Responsive Image Placement Refinements
----------------------------------------- */
+
 .about-page .story-image-wide {
     height: clamp(360px, 42vw, 500px);
     min-height: 0;
@@ -9904,16 +9649,9 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     }
 }
 
-/* ==========================================================================
-   CONTACT PAGE STYLES
-   ==========================================================================
-   Purpose: Contact, support, location, and FAQ page styling
-   Scope: .contact-page and .contact-main selectors only
-============================================================================ */
 
-/* ----------------------------------------
-   Contact Base Layout
----------------------------------------- */
+
+
 .contact-page {
     --contact-bg-top: #f6f0e6;
     --contact-bg-bottom: #efe5d7;
@@ -10013,9 +9751,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     line-height: 1.72;
 }
 
-/* ----------------------------------------
-   Contact Hero
----------------------------------------- */
+
 .contact-page .contact-hero__grid {
     display: grid;
     grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
@@ -10058,9 +9794,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     line-height: 1.12;
 }
 
-/* ----------------------------------------
-   Contact Form and Info
----------------------------------------- */
+
 .contact-page .contact-support__grid,
 .contact-page .contact-community__grid {
     display: grid;
@@ -10246,9 +9980,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     font-size: 1.3rem;
 }
 
-/* ----------------------------------------
-   Contact Location and Operations
----------------------------------------- */
+
 .contact-page .contact-map-frame {
     overflow: hidden;
     margin-top: 1rem;
@@ -10347,9 +10079,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     color: var(--contact-title);
 }
 
-/* ----------------------------------------
-   Contact FAQ and Community
----------------------------------------- */
+
 .contact-page .contact-faq-card details {
     padding-top: 1rem;
     margin-top: 1rem;
@@ -10399,9 +10129,7 @@ html.dark .blog-detail-page .blog-detail-panel--highlight {
     box-shadow: 0 18px 36px rgba(24, 50, 40, 0.08);
 }
 
-/* ----------------------------------------
-   Contact Dark Mode
----------------------------------------- */
+
 html.dark .contact-page {
     --contact-bg-top: #0e1613;
     --contact-bg-bottom: #13201b;
@@ -10431,9 +10159,7 @@ html.dark .contact-page .contact-support-card__aside {
     border-color: rgba(255, 255, 255, 0.08);
 }
 
-/* ----------------------------------------
-   Contact Responsive Styles
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .contact-page .contact-hero__grid,
     .contact-page .contact-support__grid,
@@ -10497,16 +10223,9 @@ html.dark .contact-page .contact-support-card__aside {
     }
 }
 
-/* ==========================================================================
-   CART PAGE STYLES
-   ==========================================================================
-   Purpose: Standalone modal-style cart and subscription review layout
-   Scope: .cart-page and .cart-modal selectors only
-============================================================================ */
 
-/* ----------------------------------------
-   Cart Base Layout
----------------------------------------- */
+
+
 .cart-page {
     --cart-bg: radial-gradient(circle at top left, rgba(255, 255, 255, 0.2), transparent 30%),
         linear-gradient(135deg, #f2eadf 0%, #f7f3ec 42%, #ebe5dc 100%);
@@ -10522,16 +10241,9 @@ html.dark .contact-page .contact-support-card__aside {
     background: var(--cart-bg);
 }
 
-/* ==========================================================================
-   AUTH PAGE STYLES
-   ==========================================================================
-   Purpose: Standalone popup-style login and registration pages
-   Scope: .auth-page, .login-page, and .register-page selectors only
-============================================================================ */
 
-/* ----------------------------------------
-   Auth Base Layout
----------------------------------------- */
+
+
 .auth-page {
     --auth-bg: radial-gradient(circle at top left, rgba(255, 255, 255, 0.12), transparent 32%),
         linear-gradient(135deg, #183228 0%, #244336 45%, #768259 100%);
@@ -10567,9 +10279,7 @@ html.dark .contact-page .contact-support-card__aside {
     overflow: hidden;
 }
 
-/* ----------------------------------------
-   Auth Header
----------------------------------------- */
+
 .auth-page .auth-header {
     display: grid;
     gap: 1.25rem;
@@ -10626,9 +10336,7 @@ html.dark .contact-page .contact-support-card__aside {
     line-height: 1.6;
 }
 
-/* ----------------------------------------
-   Auth Form
----------------------------------------- */
+
 .auth-page .auth-form {
     display: grid;
     gap: 1rem;
@@ -10782,9 +10490,7 @@ html.dark .contact-page .contact-support-card__aside {
     transform: translateY(-2px);
 }
 
-/* ----------------------------------------
-   Auth Footer
----------------------------------------- */
+
 .auth-page .auth-footer {
     display: grid;
     gap: 0.55rem;
@@ -10806,9 +10512,7 @@ html.dark .contact-page .contact-support-card__aside {
     font-size: 0.92rem;
 }
 
-/* ----------------------------------------
-   Auth Dark Mode
----------------------------------------- */
+
 html.dark .auth-page {
     --auth-bg: radial-gradient(circle at top left, rgba(255, 255, 255, 0.06), transparent 26%),
         linear-gradient(135deg, #09110e 0%, #111a17 45%, #22312a 100%);
@@ -10839,9 +10543,7 @@ html.dark .auth-page .auth-password-toggle {
     color: var(--heading-dark);
 }
 
-/* ----------------------------------------
-   Auth Responsive Styles
----------------------------------------- */
+
 @media (max-width: 767px) {
     .auth-page .auth-shell {
         padding: 1rem;
@@ -10957,9 +10659,7 @@ html.dark .auth-page .auth-password-toggle {
     line-height: 1.68;
 }
 
-/* ----------------------------------------
-   Cart Header
----------------------------------------- */
+
 .cart-page .cart-header {
     display: flex;
     align-items: flex-start;
@@ -11028,9 +10728,7 @@ html.dark .auth-page .auth-password-toggle {
     padding: 0;
 }
 
-/* ----------------------------------------
-   Cart Shared Cards
----------------------------------------- */
+
 .cart-page .cart-section__header {
     display: grid;
     gap: 0.35rem;
@@ -11127,9 +10825,7 @@ html.dark .auth-page .auth-password-toggle {
     font: inherit;
 }
 
-/* ----------------------------------------
-   Data Cards and Lists
----------------------------------------- */
+
 .cart-page .cart-data-card {
     padding: 1.35rem;
 }
@@ -11169,9 +10865,7 @@ html.dark .auth-page .auth-password-toggle {
     font-weight: 600;
 }
 
-/* ----------------------------------------
-   Logistics
----------------------------------------- */
+
 .cart-page .cart-choice-group {
     display: grid;
     gap: 0.85rem;
@@ -11236,9 +10930,7 @@ html.dark .auth-page .auth-password-toggle {
     font: inherit;
 }
 
-/* ----------------------------------------
-   Add-ons and Policies
----------------------------------------- */
+
 .cart-page .cart-addon-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -11268,9 +10960,7 @@ html.dark .auth-page .auth-password-toggle {
     font-weight: 700;
 }
 
-/* ----------------------------------------
-   Summary Sidebar
----------------------------------------- */
+
 .cart-page .cart-sidebar {
     position: sticky;
     top: 1rem;
@@ -11426,9 +11116,7 @@ html.dark .auth-page .auth-password-toggle {
     transform: translateY(-2px);
 }
 
-/* ----------------------------------------
-   Cart Dark Mode
----------------------------------------- */
+
 html.dark .cart-page {
     --cart-bg: radial-gradient(circle at top left, rgba(86, 138, 115, 0.14), transparent 26%),
         linear-gradient(135deg, #0b1311 0%, #101917 44%, #16201c 100%);
@@ -11471,9 +11159,7 @@ html.dark .cart-page .cart-summary-list--compact {
     background: rgba(124, 162, 141, 0.05);
 }
 
-/* ----------------------------------------
-   Cart Responsive Styles
----------------------------------------- */
+
 @media (max-width: 1199px) {
     .cart-page .cart-layout {
         grid-template-columns: 1fr;
@@ -11532,11 +11218,7 @@ html.dark .cart-page .cart-summary-list--compact {
     }
 }
 
-/* ==========================================================================
-   LEGAL PAGE STYLES
-   ==========================================================================
-   Purpose: Shared layout for privacy policy and terms pages
-============================================================================ */
+
 
 .legal-page {
     --legal-bg-top: #f5eee2;
@@ -11683,10 +11365,7 @@ html.dark .legal-page .legal-main {
     }
 }
 
-/* =============================================================================
-   MOBILE LAYOUT SAFEGUARDS
-   Purpose: Prevent overflow and keep card-based layouts contained on small screens
-============================================================================= */
+
 
 @media (max-width: 767px) {
     .home-page-2 .organic-showcase__bottom,
@@ -11732,10 +11411,7 @@ html.dark .legal-page .legal-main {
     }
 }
 
-/* =============================================================================
-   FINAL RESPONSIVE SPACING CLEANUP
-   Purpose: Normalize section spacing and container padding on tablet/mobile
-============================================================================= */
+
 
 @media (max-width: 991px) {
     .container {

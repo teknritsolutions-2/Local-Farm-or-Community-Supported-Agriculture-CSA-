@@ -1,95 +1,41 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - PRODUCT DETAILS PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Reusable product details page for CSA box plans with product hero,
-                  seasonal variation, subscription details, delivery notes,
-                  add-ons, sourcing information, and FAQ
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, SEO, fonts, styles
-      2. Skip Link - Accessibility skip navigation
-      3. Navigation - Main site navigation with mobile menu
-      4. Product Hero - Product summary and subscription card
-      5. Plan Overview and Box Contents
-      6. Seasonal Variation - Tabbed harvest examples
-      7. Subscription and Delivery Information
-      8. Add-ons and Farm Source
-      9. FAQ - Common plan and delivery questions
-      10. Footer - Site footer with links and newsletter form
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <!-- Viewport meta tag is essential for responsive design - do not remove -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Search engine optimization meta tags
-          Update: Replace https://purefields.com with your actual domain
-    ======================================== -->
     <meta name="description" content="View the Pure Fields Family Box details, including price, box contents, seasonal variation, subscription terms, delivery options, add-ons, and FAQ.">
     <meta name="keywords" content="organic farm, CSA, community supported agriculture, local produce, organic vegetables, sustainable farming">
     <meta name="author" content="Pure Fields">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://purefields.com/products-details.html?plan=family">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://purefields.com/products-details.html?plan=family">
     <meta property="og:title" content="Pure Fields Family Box - Product Details">
     <meta property="og:description" content="See what is included in the Family Box, how seasonal variation works, and how the subscription is managed.">
-    <meta property="og:image" content="../../assets/images/Products details imgs/pexels-kayla-perry-122441854-29851450.jpg">
+    <meta property="og:image" content="../../assets/images/pexels-kayla-perry-122441854-29851450.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://purefields.com/products-details.html?plan=family">
     <meta property="twitter:title" content="Pure Fields Family Box - Product Details">
     <meta property="twitter:description" content="See what is included in the Family Box, how seasonal variation works, and how the subscription is managed.">
-    <meta property="twitter:image" content="../../assets/images/Products details imgs/pexels-kayla-perry-122441854-29851450.jpg">
+    <meta property="twitter:image" content="../../assets/images/pexels-kayla-perry-122441854-29851450.jpg">
 
     <title>Family Box | Pure Fields Product Details</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet (Right-to-Left languages) -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 
-    <!-- ========================================
-          JSON-LD STRUCTURED DATA (SEO)
-    ======================================== -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -114,7 +60,7 @@
         },
         "openingHours": "Mo-Fr 08:00-18:00",
         "priceRange": "$$",
-        "image": "https://purefields.com/assets/images/Products%20details%20imgs/pexels-kayla-perry-122441854-29851450.jpg",
+        "image": "https://purefields.com/assets/images/pexels-kayla-perry-122441854-29851450.jpg",
         "sameAs": [
             "https://facebook.com/purefields",
             "https://instagram.com/purefields",
@@ -125,26 +71,11 @@
 </head>
 <body class="product-details-page">
 
-    <!-- ========================================
-          2. SKIP LINK (Accessibility)
-          ========================================
-          Purpose: Allows keyboard users to skip navigation and go directly to main content
-          Related CSS: .skip-link styles in style.css
-    ======================================== -->
-    <!-- Skip to main content for screen readers -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========================================
-          3. NAVIGATION SECTION
-          ========================================
-          Features: Fixed header, dropdown menus, mobile hamburger menu, theme toggle
-          Related JS: mobile-menu-toggle, theme-toggle, rtl-toggle handlers
-          Related CSS: .site-nav, .desktop-menu, .mobile-menu styles
-    ======================================== -->
     <nav class="site-nav" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-row">
-                <!-- Logo -->
                 <a href="index.html" class="nav-logo" aria-label="Pure Fields - Home">
                     <i class="material-icons" aria-hidden="true">eco</i>
                     <div class="logo-text">
@@ -152,7 +83,6 @@
                     </div>
                 </a>
 
-                <!-- Desktop Menu -->
                 <ul class="desktop-menu" role="menubar">
                     <li class="dropdown" role="none">
                         <a href="#" role="menuitem" aria-haspopup="true" aria-expanded="false">Home <i class="material-icons" aria-hidden="true">expand_more</i></a>
@@ -174,7 +104,6 @@
                     </li>
                 </ul>
 
-                <!-- Nav Actions -->
                 <div class="nav-actions">
                     <button id="theme-toggle" class="nav-btn" aria-label="Toggle dark/light theme" aria-pressed="false">
                         <i class="material-icons" aria-hidden="true">light_mode</i>
@@ -195,7 +124,6 @@
                 </div>
             </div>
 
-            <!-- Mobile Menu -->
             <ul id="mobile-menu" class="mobile-menu hidden" role="menu" aria-label="Mobile navigation">
                 <li class="dropdown" role="none">
                     <a href="#" role="menuitem" aria-haspopup="true">Home <i class="material-icons" aria-hidden="true">expand_more</i></a>
@@ -220,20 +148,7 @@
         </div>
     </nav>
 
-    <!-- ========================================
-          4. MAIN CONTENT AREA
-          ========================================
-          Purpose: Reusable product detail view for all CSA plans
-          Accessibility: Skip link target and page-specific reading order
-          Dynamic Behavior: Content is hydrated from main.js using ?plan=small|family|fruit|vegetable
-    ======================================== -->
     <main id="main-content" class="product-detail-main" tabindex="-1">
-        <!-- ========================================
-              5. PRODUCT HERO SECTION
-              ========================================
-              Purpose: Presents the product, price, size, cadence, and primary subscribe action
-              Accessibility: Hero content is grouped with a single page H1 and semantic summary data
-        ======================================== -->
         <section class="product-detail-hero" aria-labelledby="product-detail-title">
             <div class="product-detail-shell product-detail-hero__grid">
                 <div class="product-detail-hero__media">
@@ -246,7 +161,7 @@
                     <figure class="product-detail-hero__primary-media">
                         <img
                             id="product-hero-image"
-                            src="../../assets/images/Products details imgs/pexels-kayla-perry-122441854-29851450.jpg"
+                            src="../../assets/images/pexels-kayla-perry-122441854-29851450.jpg"
                             alt="Family box basket filled with tomatoes and peppers"
                             loading="eager"
                         >
@@ -262,7 +177,7 @@
                         <figure class="product-detail-hero__secondary-media">
                             <img
                                 id="product-secondary-image"
-                                src="../../assets/images/Products details imgs/pexels-nc-farm-bureau-mark-2255920.jpg"
+                                src="../../assets/images/pexels-nc-farm-bureau-mark-2255920.jpg"
                                 alt="Bushel basket packed with family box staples"
                                 loading="lazy"
                             >
@@ -314,12 +229,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              6. PLAN OVERVIEW SECTION
-              ========================================
-              Purpose: Explains who this plan fits and how members usually use it
-              Accessibility: Overview cards keep supporting information in a simple reading order
-        ======================================== -->
         <section class="product-detail-section product-detail-overview" aria-labelledby="overview-title">
             <div class="product-detail-shell product-detail-overview__grid">
                 <div class="product-detail-section__header product-detail-section__header--compact">
@@ -350,12 +259,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              7. WHAT'S INCLUDED SECTION
-              ========================================
-              Purpose: Shows sample box contents and approximate quantity
-              Accessibility: Quantity information is presented in semantic list form
-        ======================================== -->
         <section class="product-detail-section product-detail-included" aria-labelledby="included-title">
             <div class="product-detail-shell product-detail-included__grid">
                 <article class="product-detail-content-card">
@@ -395,12 +298,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              8. SEASONAL VARIATION SECTION
-              ========================================
-              Purpose: Shows how the product changes across spring, summer, fall, and winter
-              Accessibility: Uses a keyboard-friendly tab pattern with labeled panels
-        ======================================== -->
         <section class="product-detail-section product-detail-seasonal" aria-labelledby="seasonal-title">
             <div class="product-detail-shell">
                 <div class="product-detail-section__header product-detail-section__header--split">
@@ -486,12 +383,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              9. SUBSCRIPTION AND DELIVERY SECTION
-              ========================================
-              Purpose: Covers billing structure, start timing, renewal, and route logistics
-              Accessibility: Uses definition-style data rows for easier scanning and narration
-        ======================================== -->
         <section class="product-detail-section product-detail-logistics" aria-labelledby="subscription-title">
             <div class="product-detail-shell product-detail-logistics__grid">
                 <article class="product-detail-data-card">
@@ -550,12 +441,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              10. ADD-ONS SECTION
-              ========================================
-              Purpose: Surfaces related extras that pair naturally with the Family Box
-              Accessibility: Add-on cards expose label, description, and price in a consistent pattern
-        ======================================== -->
         <section class="product-detail-section product-detail-addons" aria-labelledby="addons-title">
             <div class="product-detail-shell">
                 <div class="product-detail-section__header product-detail-section__header--split">
@@ -595,26 +480,20 @@
             </div>
         </section>
 
-        <!-- ========================================
-              11. FARM SOURCE AND FRESHNESS SECTION
-              ========================================
-              Purpose: Builds trust with local sourcing, harvest timing, and freshness notes
-              Accessibility: Text information remains readable without relying on the images
-        ======================================== -->
         <section class="product-detail-section product-detail-source" aria-labelledby="source-title">
             <div class="product-detail-shell product-detail-source__grid">
                 <div class="product-detail-source__media">
                     <img
                         id="source-image-large"
                         class="product-detail-source__image product-detail-source__image--large"
-                        src="../../assets/images/Products details imgs/pexels-nc-farm-bureau-mark-2255924.jpg"
+                        src="../../assets/images/pexels-nc-farm-bureau-mark-2255924.jpg"
                         alt="Seasonal basket filled for a full family route"
                         loading="lazy"
                     >
                     <img
                         id="source-image-small"
                         class="product-detail-source__image product-detail-source__image--small"
-                        src="../../assets/images/Products details imgs/pexels-helenalopes-27177504.jpg"
+                        src="../../assets/images/pexels-helenalopes-27177504.jpg"
                         alt="Harvest basket filled with fresh greens"
                         loading="lazy"
                     >
@@ -648,12 +527,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              12. FAQ SECTION
-              ========================================
-              Purpose: Answers the most common questions about substitutions, delivery, billing, allergies, and plan changes
-              Accessibility: Native details/summary keeps the accordion keyboard accessible without extra JS
-        ======================================== -->
         <section class="product-detail-section product-detail-faq" aria-labelledby="faq-title">
             <div class="product-detail-shell">
                 <div class="product-detail-section__header product-detail-section__header--split">
@@ -690,13 +563,6 @@
         </section>
     </main>
 
-    <!-- ===================================================================
-          10. FOOTER SECTION
-          ========================================
-          Features: Brand info, quick links, support links, newsletter form
-          Related JS: Newsletter form validation in main.js
-          Related CSS: .farm-footer styles in style.css
-    ========================================================================= -->
     <footer class="farm-footer" role="contentinfo">
         <div class="farm-footer-inner">
             <div class="farm-col brand-col">
@@ -753,13 +619,6 @@
                 <div class="line" aria-hidden="true"></div>
                 <p>Subscribe to get the latest updates on fresh produce and special offers.</p>
 
-                <!-- ========================================
-                      NEWSLETTER FORM WITH VALIDATION
-                      ========================================
-                      Features: Email validation, error/success states
-                      Related JS: Form validation in main.js Section 8
-                      Related CSS: .newsletter-form styles in style.css
-                ======================================== -->
                 <form class="newsletter-form" id="newsletter-form" aria-label="Subscribe to newsletter">
                     <div class="form-group">
                         <input
@@ -779,7 +638,6 @@
         </div>
     </footer>
 
-    <!-- Main JavaScript -->
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>

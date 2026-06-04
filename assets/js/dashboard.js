@@ -1,7 +1,4 @@
-/**
- * Dashboard interactions for admin and user dashboards.
- * Restores packing toggles, delivery skips/pauses, and add-on buttons.
- */
+
 document.addEventListener('DOMContentLoaded', function() {
     const dashboardSidebar = document.querySelector('.dashboard-sidebar');
     const mobileToggle = document.querySelector('.dashboard-mobile-toggle');

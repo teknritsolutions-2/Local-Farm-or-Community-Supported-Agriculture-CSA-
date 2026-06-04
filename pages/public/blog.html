@@ -1,93 +1,41 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - BLOG PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: CSA blog page with featured stories, filters, seasonal education,
-                  recipe ideas, farm updates, and newsletter signup
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, SEO, fonts, styles
-      2. Skip Link - Accessibility skip navigation
-      3. Navigation - Main site navigation with mobile menu
-      4. Blog Hero - Page intro and current focus
-      5. Featured Story and Filters - Hero article plus topic filters
-      6. Latest Posts Grid - Filterable article cards
-      7. Seasonal Spotlight and Recipes - Harvest learning and meal ideas
-      8. Farmer Stories and CSA Education - Trust and membership guidance
-      9. Newsletter and CTA - Updates signup and subscription prompt
-      10. Footer - Site footer with links and newsletter form
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Search engine optimization meta tags
-          Update: Replace https://purefields.com with your actual domain
-    ======================================== -->
     <meta name="description" content="Read Pure Fields blog stories for recipes, seasonal harvest updates, CSA tips, farm news, and member guidance.">
     <meta name="keywords" content="CSA blog, farm blog, produce recipes, seasonal harvest, community supported agriculture, local farm news">
     <meta name="author" content="Pure Fields">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://purefields.com/blog.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://purefields.com/blog.html">
     <meta property="og:title" content="Pure Fields Blog - Recipes, Harvest Notes, and CSA Tips">
     <meta property="og:description" content="Recipes, farm updates, seasonal harvest news, and practical CSA tips from Pure Fields.">
-    <meta property="og:image" content="../../assets/images/blog imgs/pexels-n-voitkevich-5425794.jpg">
+    <meta property="og:image" content="../../assets/images/pexels-n-voitkevich-5425794.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://purefields.com/blog.html">
     <meta property="twitter:title" content="Pure Fields Blog - Recipes, Harvest Notes, and CSA Tips">
     <meta property="twitter:description" content="Recipes, farm updates, seasonal harvest news, and practical CSA tips from Pure Fields.">
-    <meta property="twitter:image" content="../../assets/images/blog imgs/pexels-n-voitkevich-5425794.jpg">
+    <meta property="twitter:image" content="../../assets/images/pexels-n-voitkevich-5425794.jpg">
 
     <title>Blog | Pure Fields - Recipes, Harvest Notes, and CSA Tips</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 
-    <!-- ========================================
-          JSON-LD STRUCTURED DATA (SEO)
-    ======================================== -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -108,21 +56,8 @@
 </head>
 <body class="blog-page">
 
-    <!-- ========================================
-          2. SKIP LINK (Accessibility)
-          ========================================
-          Purpose: Allows keyboard users to skip navigation and go directly to main content
-          Related CSS: .skip-link styles in style.css
-    ======================================== -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========================================
-          3. NAVIGATION SECTION
-          ========================================
-          Features: Fixed header, dropdown menus, mobile hamburger menu, theme toggle
-          Related JS: mobile-menu-toggle, theme-toggle, rtl-toggle handlers
-          Related CSS: .site-nav, .desktop-menu, .mobile-menu styles
-    ======================================== -->
     <nav class="site-nav" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-row">
@@ -198,20 +133,8 @@
         </div>
     </nav>
 
-    <!-- ========================================
-          4. MAIN CONTENT AREA
-          ========================================
-          Purpose: Blog education, recipes, and farm journal content
-          Accessibility: Skip link target for keyboard and screen-reader users
-    ======================================== -->
     <main id="main-content" class="blog-journal" tabindex="-1">
 
-        <!-- ========================================
-              5. BLOG HERO SECTION
-              ========================================
-              Purpose: Introduces the journal and sets the editorial focus
-              Accessibility: Uses one H1 and concise supporting copy
-        ======================================== -->
         <section class="blog-hero" aria-labelledby="blog-hero-title">
             <div class="blog-shell blog-hero__grid">
                 <div class="blog-hero__content">
@@ -231,12 +154,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              6. FEATURED POST AND CATEGORY FILTERS
-              ========================================
-              Purpose: Highlights the lead story and gives users quick topic filters
-              Accessibility: Filter buttons use aria-pressed and cards update via hidden state
-        ======================================== -->
         <section class="blog-featured" aria-labelledby="featured-post-title">
             <div class="blog-shell">
                 <div class="blog-section-heading">
@@ -249,7 +166,7 @@
 
                 <article class="blog-featured-card">
                     <a href="blog-details.html?article=weekly-box" class="blog-featured-card__media" aria-label="Read the full article about this week's CSA box">
-                        <img src="../../assets/images/blog imgs/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce basket prepared for the weekly CSA box" loading="lazy">
+                        <img src="../../assets/images/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce basket prepared for the weekly CSA box" loading="lazy">
                     </a>
                     <div class="blog-featured-card__content">
                         <div class="blog-meta-row">
@@ -281,12 +198,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              7. LATEST BLOG POSTS GRID
-              ========================================
-              Purpose: Shows recent articles with images, categories, and excerpts
-              Accessibility: Cards remain in the document and toggle with the hidden attribute
-        ======================================== -->
         <section class="blog-latest" aria-labelledby="latest-posts-title">
             <div class="blog-shell">
                 <div class="blog-section-heading">
@@ -299,7 +210,7 @@
                 <div class="blog-post-grid" id="latest-posts">
                     <article class="blog-post-card" data-blog-category="recipes">
                         <a href="blog-details.html?article=family-box-dinners" aria-label="Read the full article about three dinners from one family box">
-                            <img src="../../assets/images/blog imgs/pexels-farhad-5713732.jpg" alt="Fresh produce prepared for a quick seasonal meal" loading="lazy">
+                            <img src="../../assets/images/pexels-farhad-5713732.jpg" alt="Fresh produce prepared for a quick seasonal meal" loading="lazy">
                         </a>
                         <div class="blog-post-card__content">
                             <div class="blog-meta-row">
@@ -313,7 +224,7 @@
 
                     <article class="blog-post-card" data-blog-category="seasonal">
                         <a href="blog-details.html?article=store-leafy-greens" aria-label="Read the full article about storing leafy greens">
-                            <img src="../../assets/images/blog imgs/pexels-damir-mijailovic-1921088-5542250.jpg" alt="Fresh basil prepared for storage and longer shelf life" loading="lazy">
+                            <img src="../../assets/images/pexels-damir-mijailovic-1921088-5542250.jpg" alt="Fresh basil prepared for storage and longer shelf life" loading="lazy">
                         </a>
                         <div class="blog-post-card__content">
                             <div class="blog-meta-row">
@@ -327,7 +238,7 @@
 
                     <article class="blog-post-card" data-blog-category="farm-news">
                         <a href="blog-details.html?article=spring-planting" aria-label="Read the full article about early spring planting">
-                            <img src="../../assets/images/blog imgs/pexels-shvetsa-5830995.jpg" alt="Hands transplanting seedlings on a local farm" loading="lazy">
+                            <img src="../../assets/images/pexels-shvetsa-5830995.jpg" alt="Hands transplanting seedlings on a local farm" loading="lazy">
                         </a>
                         <div class="blog-post-card__content">
                             <div class="blog-meta-row">
@@ -341,7 +252,7 @@
 
                     <article class="blog-post-card" data-blog-category="csa-tips">
                         <a href="blog-details.html?article=pause-skip-week" aria-label="Read the full article about pausing or skipping a week">
-                            <img src="../../assets/images/blog imgs/pexels-valeri-mak-2319397-8523085.jpg" alt="Member checking CSA updates on a phone" loading="lazy">
+                            <img src="../../assets/images/pexels-valeri-mak-2319397-8523085.jpg" alt="Member checking CSA updates on a phone" loading="lazy">
                         </a>
                         <div class="blog-post-card__content">
                             <div class="blog-meta-row">
@@ -355,7 +266,7 @@
 
                     <article class="blog-post-card" data-blog-category="sustainability">
                         <a href="blog-details.html?article=shorter-food-routes" aria-label="Read the full article about shorter food routes">
-                            <img src="../../assets/images/blog imgs/pexels-artempodrez-5025664.jpg" alt="Route boxes loaded for local delivery" loading="lazy">
+                            <img src="../../assets/images/pexels-artempodrez-5025664.jpg" alt="Route boxes loaded for local delivery" loading="lazy">
                         </a>
                         <div class="blog-post-card__content">
                             <div class="blog-meta-row">
@@ -369,7 +280,7 @@
 
                     <article class="blog-post-card" data-blog-category="community">
                         <a href="blog-details.html?article=spring-market-dates" aria-label="Read the full article about spring market dates">
-                            <img src="../../assets/images/blog imgs/pexels-yankrukov-5479515.jpg" alt="Family visiting a greenhouse during a seasonal farm event" loading="lazy">
+                            <img src="../../assets/images/pexels-yankrukov-5479515.jpg" alt="Family visiting a greenhouse during a seasonal farm event" loading="lazy">
                         </a>
                         <div class="blog-post-card__content">
                             <div class="blog-meta-row">
@@ -384,12 +295,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              8. SEASONAL SPOTLIGHT AND RECIPES SECTION
-              ========================================
-              Purpose: Keeps harvest education and cooking advice close together
-              Accessibility: Uses simple article cards for easy scanning
-        ======================================== -->
         <section class="blog-duo" aria-labelledby="seasonal-spotlight-title">
             <div class="blog-shell blog-duo__grid">
                 <article class="blog-focus-card">
@@ -424,12 +329,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              9. FARMER STORIES AND CSA EDUCATION
-              ========================================
-              Purpose: Builds trust while answering practical membership questions
-              Accessibility: Two-column editorial cards with short linked reads
-        ======================================== -->
         <section class="blog-education" aria-labelledby="farmer-stories-title">
             <div class="blog-shell blog-education__grid">
                 <article class="blog-story-panel">
@@ -468,12 +367,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              10. NEWSLETTER SIGNUP AND PLAN CTA
-              ========================================
-              Purpose: Captures readers who want updates and routes them back to subscriptions
-              Accessibility: Uses a simple email form and clear CTA destination
-        ======================================== -->
         <section class="blog-cta" id="newsletter" aria-labelledby="blog-cta-title">
             <div class="blog-shell blog-cta__grid">
                 <article class="blog-signup-card">
@@ -498,13 +391,6 @@
 
     </main>
 
-    <!-- ========================================
-          11. FOOTER SECTION
-          ========================================
-          Features: Brand info, quick links, support links, newsletter form
-          Related JS: Newsletter form validation in main.js
-          Related CSS: .farm-footer styles in style.css
-    ======================================== -->
     <footer class="farm-footer" role="contentinfo">
         <div class="farm-footer-inner">
             <div class="farm-col brand-col">

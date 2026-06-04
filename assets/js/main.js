@@ -1,63 +1,8 @@
-/* =============================================================================
-   PURE FIELDS - MAIN JAVASCRIPT
-   =============================================================================
 
-   Project: Local Farm & Community Supported Agriculture (CSA) Website
-   Description: A responsive, accessible, and SEO-friendly website for organic farms
-   Version: 1.0.0
 
-   Table of Contents:
-   ------------------
-   1. Dark Mode Toggle - Handles light/dark theme switching with localStorage
-   2. RTL Toggle - Handles right-to-left layout direction switching
-   3. Hamburger Menu Toggle - Mobile navigation menu functionality
-   4. Smooth Scrolling - Animated scroll to anchor links
-   5. Legacy About Section Animation - Intersection Observer for the older homepage about block
-   6. Testimonial Slider (Home Page 1) - Client testimonials carousel
-   7. Testimonial Slider (Home Page 2) - Horizontal testimonial track
-   8. Transparency Tabs - Tabbed content interface for Home Page 1
-   9. Newsletter Form Validation - Newsletter signup validation
-   10. Keyboard Navigation - Enhanced keyboard accessibility
-   11. Loading States - Skeleton loaders and lazy loading images
-   12. Contact Form Validation - Full contact form validation
-   13. Product Details Seasonal Tabs - Accessible seasonal switcher for the detail page
-   14. Product Details Content Hydration - Reusable single-page content for all box types
 
-   Dependencies:
-   - Google Material Icons (loaded in HTML)
-   - Font Awesome 6.5.1 (loaded in HTML)
-   - Google Fonts: Poppins & Lora (loaded in HTML)
 
-   Browser Support: Chrome 80+, Firefox 75+, Safari 13+, Edge 80+
 
-================================================================================ */
-
-/* =============================================================================
-   PRODUCTS PAGE NOTE
-   =============================================================================
-   The products page does not require page-specific JavaScript right now.
-   Accessibility and behavior are handled with:
-   - native <details>/<summary> for the FAQ accordion
-   - standard anchor links for CTAs and section jumps
-   - shared theme, RTL, and navigation logic from this file
-================================================================================ */
-
-/* =============================================================================
-   1. DARK MODE TOGGLE
-   =============================================================================
-   Purpose: Toggle between light and dark themes
-   Storage: Saves preference to localStorage for persistence
-   Features:
-   - Respects system preference on first visit
-   - Toggles CSS class on html element
-   - Updates theme icon dynamically
-   - Listens for system theme changes
-
-   Usage:
-   <button id="theme-toggle" aria-label="Toggle dark/light theme">
-     <i class="material-icons">light_mode</i>
-   </button>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     // Remove skeleton prefetch state on load
@@ -77,11 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
         html.classList.remove('dark');
     }
 
-    /**
-     * Updates the theme toggle icon based on current theme
-     * @function updateThemeIcon
-     * @returns {void}
-     */
+
     function syncThemeControl(button, isDark) {
         if (!button) return;
 
@@ -124,22 +65,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* =============================================================================
-   2. RTL TOGGLE
-   =============================================================================
-   Purpose: Toggle between left-to-right and right-to-left layouts
-   Storage: Saves preference to localStorage
-   Features:
-   - Switches dir attribute on html element
-   - Works with CSS for RTL layout adjustments
 
-   Usage:
-   <button id="rtl-toggle" aria-label="Toggle right-to-left layout">
-     <span class="nav-btn__label">RTL</span>
-   </button>
-
-   Note: Add rtl.css stylesheet for complete RTL support
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const rtlToggle = document.getElementById('rtl-toggle');
@@ -159,11 +85,7 @@ document.addEventListener('DOMContentLoaded', function() {
         return label;
     }
 
-    /**
-     * Syncs the RTL toggle state with the current document direction.
-     * @function updateDirectionState
-     * @returns {void}
-     */
+
     function syncDirectionControl(button, isRtl) {
         if (!button) return;
         const label = ensureDirectionLabel(button);
@@ -202,22 +124,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   3. HAMBURGER MENU TOGGLE
-   =============================================================================
-   Purpose: Toggle mobile navigation menu
-   Features:
-   - Shows/hides mobile menu on click
-   - Closes menu when clicking outside
-   - Closes menu when clicking a menu link
-   - Updates toggle icon between menu and close icons
 
-   Usage:
-   <button id="mobile-menu-toggle" aria-label="Toggle mobile menu">
-     <i class="material-icons">menu</i>
-   </button>
-   <ul id="mobile-menu" class="mobile-menu hidden">...</ul>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const menuToggle = document.getElementById('mobile-menu-toggle');
@@ -459,11 +366,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.addEventListener('directionchange', syncUtilityButtons);
 });
 
-/* =============================================================================
-   3A. SHARED FOOTER LINK ENHANCEMENTS
-   =============================================================================
-   Purpose: Keep legal links consistent across repeated static footers.
-============================================================================= */
+
 
 document.addEventListener('DOMContentLoaded', function() {
     const supportColumns = Array.from(document.querySelectorAll('.farm-footer .links-col')).filter(function(column) {
@@ -501,17 +404,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* =============================================================================
-   4. SMOOTH SCROLLING
-=============================================================================
-   Purpose: Animate scroll to anchor links
-   Features:
-   - Smooth scroll behavior for internal links
-   - Closes mobile menu when navigating
 
-   Usage:
-   <a href="#section-id">Scroll to Section</a>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
@@ -534,15 +427,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* =============================================================================
-   4A. FORM VALIDATION HELPERS
-   =============================================================================
-   Purpose: Provide friendly inline validation for newsletter and contact forms.
-   Features:
-   - Prevents submit when invalid
-   - Surfaces the native validation message in a nearby error span
-   - Adds aria-live updates for screen readers
-============================================================================= */
+
 
 document.addEventListener('DOMContentLoaded', function() {
     const forms = document.querySelectorAll('.newsletter-form, .contact-form, .auth-form');
@@ -609,11 +494,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* =============================================================================
-   4B. AUTH PASSWORD TOGGLE
-=============================================================================
-   Purpose: Provide inline password visibility toggles on auth forms.
-============================================================================= */
+
 
 document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('[data-password-toggle]').forEach(function(button) {
@@ -643,26 +524,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* =============================================================================
-   5. LEGACY ABOUT SECTION ANIMATION
-=============================================================================
-   Purpose: Animate the older homepage-style about block when it scrolls into view
-   Features:
-   - Uses Intersection Observer API
-   - Triggers animations with staggered delays
-   - Only animates once (no repeat on scroll up)
 
-   Note:
-   - The current about.html page uses static semantic sections and does not require
-     page-specific JavaScript.
-
-   Usage:
-   <section class="about-section">
-     <img class="about-img-1">
-     <img class="about-img-2">
-     <div class="about-content">...</div>
-   </section>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const aboutSection = document.querySelector('.about-section');
@@ -696,24 +558,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   6. TESTIMONIAL SLIDER (Home Page 1)
-   =============================================================================
-   Purpose: Client testimonials carousel for Home Page 1
-   Features:
-   - Previous/Next navigation buttons
-   - Wraps around at first/last slide
-   - Keyboard accessible
 
-   Usage:
-   <div class="testimonial-slider">
-     <div class="testimonial-slide active">Slide 1</div>
-     <div class="testimonial-slide">Slide 2</div>
-     <div class="testimonial-slide">Slide 3</div>
-   </div>
-   <button class="testimonial-prev">Previous</button>
-   <button class="testimonial-next">Next</button>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const testimonialSlides = document.querySelectorAll('.testimonial-slide');
@@ -723,12 +568,7 @@ document.addEventListener('DOMContentLoaded', function() {
     if (testimonialSlides.length > 0) {
         let currentSlide = 0;
 
-        /**
-         * Displays the slide at the specified index
-         * @function showSlide
-         * @param {number} index - Index of the slide to show
-         * @returns {void}
-         */
+
         function showSlide(index) {
             // Wrap around
             if (index < 0) index = testimonialSlides.length - 1;
@@ -756,22 +596,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   7. TESTIMONIAL SLIDER (Home Page 2)
-   =============================================================================
-   Purpose: Client testimonials carousel for Home Page 2
-   Features:
-   - Horizontal sliding track
-   - Previous/Next navigation buttons
-   - Auto-wraps at ends
 
-   Usage:
-   <div data-testimonial-slider>
-     <div class="testimonials-slider__track">
-       <div class="testimonial-card">...</div>
-     </div>
-   </div>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const slider = document.querySelector('[data-testimonial-slider]');
@@ -786,11 +611,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     let currentIndex = 0;
 
-    /**
-     * Update slider position
-     * @function updateSlider
-     * @returns {void}
-     */
+
     function updateSlider() {
         if (track) {
             const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
@@ -801,21 +622,13 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    /**
-     * Go to next slide
-     * @function goToNext
-     * @returns {void}
-     */
+
     function goToNext() {
         currentIndex = (currentIndex + 1) % slides.length;
         updateSlider();
     }
 
-    /**
-     * Go to previous slide
-     * @function goToPrev
-     * @returns {void}
-     */
+
     function goToPrev() {
         currentIndex = (currentIndex - 1 + slides.length) % slides.length;
         updateSlider();
@@ -832,23 +645,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.addEventListener('directionchange', updateSlider);
 });
 
-/* =============================================================================
-   8. TRANSPARENCY TABS
-   =============================================================================
-   Purpose: Tabbed interface for transparency section (Home Page 1)
-   Features:
-   - Click to switch tabs
-   - Updates aria-selected for accessibility
-   - Keyboard navigation support
 
-   Usage:
-   <div class="transparency-tabs">
-     <button class="tab-btn active" data-tab="1">Tab 1</button>
-     <button class="tab-btn" data-tab="2">Tab 2</button>
-   </div>
-   <div class="tab-pane active" data-content="1">Content 1</div>
-   <div class="tab-pane" data-content="2">Content 2</div>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const tabBtns = document.querySelectorAll('.tab-btn');
@@ -881,23 +678,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   9. NEWSLETTER FORM VALIDATION
-   =============================================================================
-   Purpose: Validate newsletter signup form
-   Features:
-   - Real-time email validation on input
-   - Form submission validation
-   - Visual feedback (success/error states)
-   - Accessible error messages with ARIA
 
-   Usage:
-   <form id="newsletter-form">
-     <input type="email" id="newsletter-email" required>
-     <span id="email-error" role="alert"></span>
-     <button type="submit">Subscribe</button>
-   </form>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const newsletterForm = document.getElementById('newsletter-form');
@@ -907,22 +688,12 @@ document.addEventListener('DOMContentLoaded', function() {
     // Email validation regex - RFC 5322 compliant pattern
     const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-    /**
-     * Validates an email address format
-     * @function validateEmail
-     * @param {string} email - Email address to validate
-     * @returns {boolean} - True if valid, false otherwise
-     */
+
     function validateEmail(email) {
         return emailRegex.test(email);
     }
 
-    /**
-     * Shows error state and message
-     * @function showError
-     * @param {string} message - Error message to display
-     * @returns {void}
-     */
+
     function showError(message) {
         if (emailError) {
             emailError.textContent = message;
@@ -933,11 +704,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    /**
-     * Shows success state
-     * @function showSuccess
-     * @returns {void}
-     */
+
     function showSuccess() {
         if (emailError) {
             emailError.textContent = '';
@@ -948,11 +715,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    /**
-     * Clears all validation states
-     * @function clearValidation
-     * @returns {void}
-     */
+
     function clearValidation() {
         if (emailError) {
             emailError.textContent = '';
@@ -1033,18 +796,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   10. KEYBOARD NAVIGATION
-   =============================================================================
-   Purpose: Enhanced keyboard accessibility
-   Features:
-   - Dropdown menus open on Enter/Space
-   - Dropdown menus close on Escape
-   - Tab navigation with arrow keys for tabs
-   - Home/End key support for tab list
 
-   Usage: Automatically applied to elements with proper ARIA attributes
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     // Make dropdowns keyboard accessible
@@ -1119,21 +871,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* =============================================================================
-   11. LOADING STATES & LAZY LOADING
-   =============================================================================
-   Purpose: Handle loading states and lazy loading
-   Features:
-   - Button loading states on form submit
-   - Lazy loading images with Intersection Observer
-   - Skeleton loader ready (CSS classes available)
 
-   Usage - Lazy Loading Images:
-   <img data-src="image.jpg" src="placeholder.jpg" alt="Description">
-
-   Usage - Loading Button:
-   <button type="submit">Submit</button>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     // Add loading state to buttons on form submit
@@ -1181,26 +919,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   12. CONTACT FORM VALIDATION
-   =============================================================================
-   Purpose: Full validation for contact form
-   Features:
-   - Name validation (required, min length)
-   - Email validation (required, format)
-   - Phone validation (optional, format)
-   - Message validation (required, min length)
-   - Real-time validation feedback
 
-   Usage:
-   <form id="contact-form">
-     <input type="text" id="contact-name" required>
-     <input type="email" id="contact-email" required>
-     <input type="tel" id="contact-phone">
-     <textarea id="contact-message" required></textarea>
-     <button type="submit">Send Message</button>
-   </form>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const contactForm = document.getElementById('contact-form');
@@ -1215,22 +934,12 @@ document.addEventListener('DOMContentLoaded', function() {
     // Phone regex - accepts various formats
     const phoneRegex = /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/;
 
-    /**
-     * Validates email address format
-     * @function validateEmail
-     * @param {string} email - Email to validate
-     * @returns {boolean}
-     */
+
     function validateEmail(email) {
         return emailRegex.test(email);
     }
 
-    /**
-     * Validates phone number format
-     * @function validatePhone
-     * @param {string} phone - Phone to validate
-     * @returns {boolean}
-     */
+
     function validatePhone(phone) {
         if (!phone || phone.trim() === '') return true; // Phone is optional
         return phoneRegex.test(phone);
@@ -1347,21 +1056,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   13. PRODUCT DETAILS SEASONAL TABS
-   =============================================================================
-   Purpose: Switch seasonal harvest examples on the product details page
-   Features:
-   - Click to switch seasonal panels
-   - Updates aria-selected, tabindex, and hidden states
-   - Supports Arrow, Home, and End keyboard navigation
 
-   Usage:
-   <div data-season-tabs>
-     <button data-season-tab="spring" role="tab">Spring</button>
-     <section data-season-panel="spring" role="tabpanel">...</section>
-   </div>
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const seasonTabsRoot = document.querySelector('[data-season-tabs]');
@@ -1372,13 +1067,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (tabs.length === 0 || panels.length === 0) return;
 
-    /**
-     * Activates the requested seasonal tab and panel.
-     * @function activateSeasonTab
-     * @param {HTMLElement} targetTab - Tab button to activate
-     * @param {boolean} moveFocus - Whether focus should move to the activated tab
-     * @returns {void}
-     */
+
     function activateSeasonTab(targetTab, moveFocus) {
         const targetKey = targetTab.getAttribute('data-season-tab');
 
@@ -1436,21 +1125,7 @@ document.addEventListener('DOMContentLoaded', function() {
     );
 });
 
-/* =============================================================================
-   14. PRODUCT DETAILS CONTENT HYDRATION
-   =============================================================================
-   Purpose: Reuse one product details page for multiple box types
-   Features:
-   - Reads the active plan from ?plan=small|family|fruit|vegetable
-   - Updates hero, overview, seasonal copy, policies, add-ons, and FAQ
-   - Keeps Family Box as the default when no plan is provided
 
-   Usage:
-   products-details.html?plan=small
-   products-details.html?plan=family
-   products-details.html?plan=fruit
-   products-details.html?plan=vegetable
-*/
 
 document.addEventListener('DOMContentLoaded', function() {
     const productDetailRoot = document.querySelector('.product-details-page .product-detail-main');
@@ -1469,20 +1144,20 @@ document.addEventListener('DOMContentLoaded', function() {
             metaDescription: 'View the Small Box details, including price, seasonal box contents, subscription terms, delivery options, add-ons, and FAQ.',
             name: 'Small Box',
             heroImage: {
-                src: '../../assets/images/Products details imgs/pexels-kampus-7658815.jpg',
+                src: '../../assets/images/pexels-kampus-7658815.jpg',
                 alt: 'Small basket prepared for a light weekly produce share'
             },
             secondaryImage: {
-                src: '../../assets/images/Products details imgs/pexels-kampus-7658816.jpg',
+                src: '../../assets/images/pexels-kampus-7658816.jpg',
                 alt: 'Compact produce basket carried through a garden plot'
             },
             sourceImages: {
                 large: {
-                    src: '../../assets/images/Products details imgs/pexels-pixabay-248489.jpg',
+                    src: '../../assets/images/pexels-pixabay-248489.jpg',
                     alt: 'Mixed vegetables prepared for a small weekly box'
                 },
                 small: {
-                    src: '../../assets/images/Products details imgs/pexels-wadimoo-17926549.jpg',
+                    src: '../../assets/images/pexels-wadimoo-17926549.jpg',
                     alt: 'Freshly harvested radishes from a nearby field'
                 }
             },
@@ -1615,20 +1290,20 @@ document.addEventListener('DOMContentLoaded', function() {
             metaDescription: 'View the Family Box details, including price, box contents, seasonal variation, subscription terms, delivery options, add-ons, and FAQ.',
             name: 'Family Box',
             heroImage: {
-                src: '../../assets/images/Products details imgs/pexels-kayla-perry-122441854-29851450.jpg',
+                src: '../../assets/images/pexels-kayla-perry-122441854-29851450.jpg',
                 alt: 'Family box basket filled with tomatoes and peppers'
             },
             secondaryImage: {
-                src: '../../assets/images/Products details imgs/pexels-nc-farm-bureau-mark-2255920.jpg',
+                src: '../../assets/images/pexels-nc-farm-bureau-mark-2255920.jpg',
                 alt: 'Bushel basket packed with family box staples'
             },
             sourceImages: {
                 large: {
-                    src: '../../assets/images/Products details imgs/pexels-nc-farm-bureau-mark-2255924.jpg',
+                    src: '../../assets/images/pexels-nc-farm-bureau-mark-2255924.jpg',
                     alt: 'Seasonal basket filled for a full family route'
                 },
                 small: {
-                    src: '../../assets/images/Products details imgs/pexels-helenalopes-27177504.jpg',
+                    src: '../../assets/images/pexels-helenalopes-27177504.jpg',
                     alt: 'Harvest basket filled with fresh greens'
                 }
             },
@@ -1762,20 +1437,20 @@ document.addEventListener('DOMContentLoaded', function() {
             metaDescription: 'View the Fruit Box details, including price, seasonal fruit mix, subscription terms, delivery options, add-ons, and FAQ.',
             name: 'Fruit Box',
             heroImage: {
-                src: '../../assets/images/Products details imgs/pexels-jill-wellington-1638660-5421412.jpg',
+                src: '../../assets/images/pexels-jill-wellington-1638660-5421412.jpg',
                 alt: 'Apples packed for a weekly fruit subscription'
             },
             secondaryImage: {
-                src: '../../assets/images/Products details imgs/pexels-jonathan-david-1312107-31956598.jpg',
+                src: '../../assets/images/pexels-jonathan-david-1312107-31956598.jpg',
                 alt: 'Fresh strawberries packed at peak season'
             },
             sourceImages: {
                 large: {
-                    src: '../../assets/images/Products details imgs/pexels-zen-chung-5529527.jpg',
+                    src: '../../assets/images/pexels-zen-chung-5529527.jpg',
                     alt: 'Apples gathered from a local orchard'
                 },
                 small: {
-                    src: '../../assets/images/Products details imgs/pexels-zen-chung-5529561.jpg',
+                    src: '../../assets/images/pexels-zen-chung-5529561.jpg',
                     alt: 'Grapes gathered for the peak-season fruit share'
                 }
             },
@@ -1908,20 +1583,20 @@ document.addEventListener('DOMContentLoaded', function() {
             metaDescription: 'View the Vegetable Box details, including price, seasonal vegetable mix, subscription terms, delivery options, add-ons, and FAQ.',
             name: 'Vegetable Box',
             heroImage: {
-                src: '../../assets/images/Products details imgs/pexels-helenalopes-27176788.jpg',
+                src: '../../assets/images/pexels-helenalopes-27176788.jpg',
                 alt: 'Leafy greens harvested for a vegetable box'
             },
             secondaryImage: {
-                src: '../../assets/images/Products details imgs/pexels-gustavo-fring-4894576.jpg',
+                src: '../../assets/images/pexels-gustavo-fring-4894576.jpg',
                 alt: 'Fresh radishes bundled for the vegetable box'
             },
             sourceImages: {
                 large: {
-                    src: '../../assets/images/Products details imgs/pexels-helenalopes-27176778.jpg',
+                    src: '../../assets/images/pexels-helenalopes-27176778.jpg',
                     alt: 'Brassicas picked for weekly vegetable packing'
                 },
                 small: {
-                    src: '../../assets/images/Products details imgs/pexels-richa-varshney-3635708-28937089.jpg',
+                    src: '../../assets/images/pexels-richa-varshney-3635708-28937089.jpg',
                     alt: 'Sweet peppers selected for the vegetable route'
                 }
             },
@@ -2057,13 +1732,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const activePlanKey = Object.prototype.hasOwnProperty.call(planContent, requestedPlanKey) ? requestedPlanKey : 'family';
     const activePlan = planContent[activePlanKey];
 
-    /**
-     * Sets text content when the element exists.
-     * @function setTextContent
-     * @param {string} selector - CSS selector for the target node
-     * @param {string} value - New text content
-     * @returns {void}
-     */
+
     function setTextContent(selector, value) {
         const element = document.querySelector(selector);
         if (element) {
@@ -2071,13 +1740,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    /**
-     * Updates an image source and alt text.
-     * @function setImageContent
-     * @param {string} selector - CSS selector for the target image
-     * @param {{src: string, alt: string}} image - Image data
-     * @returns {void}
-     */
+
     function setImageContent(selector, image) {
         const element = document.querySelector(selector);
         if (element && image) {
@@ -2086,13 +1749,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    /**
-     * Renders label/value rows for spec-style lists.
-     * @function renderLabelValueList
-     * @param {string} selector - CSS selector for the target container
-     * @param {Array<{label: string, value: string}>} items - Rows to render
-     * @returns {void}
-     */
+
     function renderLabelValueList(selector, items) {
         const container = document.querySelector(selector);
         if (!container) return;
@@ -2102,14 +1759,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).join('');
     }
 
-    /**
-     * Renders overview or policy cards.
-     * @function renderFeatureCards
-     * @param {string} selector - CSS selector for the target container
-     * @param {Array<{label: string, title: string, description: string}>} items - Card data
-     * @param {string} className - Class name for each generated card
-     * @returns {void}
-     */
+
     function renderFeatureCards(selector, items, className) {
         const container = document.querySelector(selector);
         if (!container) return;
@@ -2123,12 +1773,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).join('');
     }
 
-    /**
-     * Renders the quantity rows in the included section.
-     * @function renderQuantityRows
-     * @param {Array<{amount: string, item: string}>} items - Quantity data
-     * @returns {void}
-     */
+
     function renderQuantityRows(items) {
         const quantityList = document.getElementById('quantity-list');
         if (!quantityList) return;
@@ -2138,13 +1783,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).join('');
     }
 
-    /**
-     * Renders pill-style chip lists.
-     * @function renderChipList
-     * @param {string} selector - CSS selector for the target container
-     * @param {string[]} items - Text values for each chip
-     * @returns {void}
-     */
+
     function renderChipList(selector, items) {
         const container = document.querySelector(selector);
         if (!container) return;
@@ -2154,12 +1793,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).join('');
     }
 
-    /**
-     * Renders all seasonal panels while keeping the existing tab structure.
-     * @function renderSeasonPanels
-     * @param {Record<string, {title: string, description: string, items: string[]}>} seasons - Seasonal content map
-     * @returns {void}
-     */
+
     function renderSeasonPanels(seasons) {
         Object.keys(seasons).forEach(function(key) {
             const panel = document.querySelector('[data-season-panel="' + key + '"]');
@@ -2179,12 +1813,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    /**
-     * Renders the add-on grid.
-     * @function renderAddons
-     * @param {Array<{badge: string, title: string, description: string, price: string}>} addons - Add-on content
-     * @returns {void}
-     */
+
     function renderAddons(addons) {
         const container = document.getElementById('addon-grid');
         if (!container) return;
@@ -2198,12 +1827,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).join('');
     }
 
-    /**
-     * Renders the source statistics row.
-     * @function renderSourceStats
-     * @param {Array<{value: string, label: string}>} stats - Source stat content
-     * @returns {void}
-     */
+
     function renderSourceStats(stats) {
         const container = document.getElementById('source-stats');
         if (!container) return;
@@ -2213,12 +1837,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).join('');
     }
 
-    /**
-     * Renders the FAQ accordion.
-     * @function renderFaqItems
-     * @param {Array<{question: string, answer: string}>} items - FAQ content
-     * @returns {void}
-     */
+
     function renderFaqItems(items) {
         const container = document.getElementById('faq-list');
         if (!container) return;
@@ -2325,14 +1944,7 @@ document.addEventListener('DOMContentLoaded', function() {
     if (twitterImage) twitterImage.setAttribute('content', activePlan.heroImage.src);
 });
 
-/* =============================================================================
-   15. BLOG FILTERS
-   =============================================================================
-   Purpose: Keep the blog page topic filters simple and lightweight
-   Features:
-   - Filters latest blog cards by topic
-   - Preserves accessibility with aria-pressed and hidden state
-================================================================================ */
+
 
 document.addEventListener('DOMContentLoaded', function() {
     const filterButtons = document.querySelectorAll('[data-blog-filter]');
@@ -2359,15 +1971,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 });
 
-/* =============================================================================
-   16. BLOG ARTICLE DETAILS
-   =============================================================================
-   Purpose: Reuse the visible article-detail shell for multiple journal posts
-   Features:
-   - Loads article-specific content from the query string
-   - Keeps the article sections visible in blog-details.html
-   - Updates hero, article body, sidebar, related posts, and metadata
-================================================================================ */
+
 
 document.addEventListener('DOMContentLoaded', function() {
     if (!document.body.classList.contains('blog-detail-page')) return;
@@ -2383,7 +1987,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'What’s in this week’s CSA box?',
             intro: 'This week leans fresh and flexible: greens, spring roots, citrus, and herbs that can move across lunches, quick dinners, and one steady weekend cook-up.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-n-voitkevich-5425794.jpg',
+                src: '../../assets/images/pexels-n-voitkevich-5425794.jpg',
                 alt: 'Seasonal produce basket prepared for the weekly CSA box'
             },
             previewTitle: 'What’s in this week’s CSA box?',
@@ -2395,7 +1999,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>That mix is useful because it gives members something crisp to eat right away, something to cook down quickly, and enough anchor produce to keep the box practical rather than decorative.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-damir-mijailovic-1921088-5542250.jpg" alt="Fresh basil prepared for longer storage" loading="lazy">
+                    <img src="../../assets/images/pexels-damir-mijailovic-1921088-5542250.jpg" alt="Fresh basil prepared for longer storage" loading="lazy">
                     <figcaption>Greens move fast in early spring, so the packing order is planned around shelf life.</figcaption>
                 </figure>
                 <section>
@@ -2439,7 +2043,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'Three dinners from one family box',
             intro: 'The easiest way to use a CSA box is to treat it like a flexible base for a few repeatable meals instead of a pile of ingredients that each need their own recipe.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-farhad-5713732.jpg',
+                src: '../../assets/images/pexels-farhad-5713732.jpg',
                 alt: 'Fresh vegetables arranged for easy weeknight meals'
             },
             previewTitle: 'Three dinners from one family box',
@@ -2451,7 +2055,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>Instead of planning by ingredient, plan by format: roasted vegetables with protein, greens folded into pasta or rice, and one bowl meal that clears leftovers.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce basket ready to be turned into a few family meals" loading="lazy">
+                    <img src="../../assets/images/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce basket ready to be turned into a few family meals" loading="lazy">
                     <figcaption>Roasting a larger batch early in the week makes the rest of the box easier to manage.</figcaption>
                 </figure>
                 <section>
@@ -2490,7 +2094,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'How to store leafy greens so they last',
             intro: 'Most early losses in a CSA box come from moisture, heat, and crowded storage. Small handling changes usually matter more than complicated prep.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-damir-mijailovic-1921088-5542250.jpg',
+                src: '../../assets/images/pexels-damir-mijailovic-1921088-5542250.jpg',
                 alt: 'Fresh basil leaves prepared for storage'
             },
             previewTitle: 'How to store leafy greens so they last',
@@ -2501,7 +2105,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>Greens break down quickly when they stay pressed together with too much moisture. Unwrap them, line the container or drawer with a towel, and give them a little air rather than sealing them too tightly.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-shvetsa-5830995.jpg" alt="Careful plant handling before trimming and storage" loading="lazy">
+                    <img src="../../assets/images/pexels-shvetsa-5830995.jpg" alt="Careful plant handling before trimming and storage" loading="lazy">
                     <figcaption>Sorting and drying greens early saves more produce than washing everything at once.</figcaption>
                 </figure>
                 <section>
@@ -2541,7 +2145,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'Field notes from early spring planting',
             intro: 'Spring planting always looks slower from the outside than it feels on the farm. Trays, timing, and weather windows shape the next few weeks of the box before members see any of it.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-shvetsa-5830995.jpg',
+                src: '../../assets/images/pexels-shvetsa-5830995.jpg',
                 alt: 'Hands transplanting seedlings into soil trays'
             },
             previewTitle: 'Field notes from early spring planting',
@@ -2552,7 +2156,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>Growers are balancing warm spells, cool nights, bed preparation, and labor availability. That means the field can look calm while the real work happens in trays, tunnels, and short planting windows.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce basket shaped by early planting decisions" loading="lazy">
+                    <img src="../../assets/images/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce basket shaped by early planting decisions" loading="lazy">
                     <figcaption>Early field decisions ripple forward into the market table and the CSA route.</figcaption>
                 </figure>
                 <section>
@@ -2592,7 +2196,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'How to pause or skip a week without losing rhythm',
             intro: 'Good subscription systems should flex with real schedules. Members usually get the most from a CSA when they adjust early and keep the plan matched to how they are actually cooking.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-valeri-mak-2319397-8523085.jpg',
+                src: '../../assets/images/pexels-valeri-mak-2319397-8523085.jpg',
                 alt: 'Member checking CSA schedule updates on a phone'
             },
             previewTitle: 'How to pause or skip a week without losing rhythm',
@@ -2603,7 +2207,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>The closer the box is to packing, the fewer options there are. Members who update their plan early usually keep the most control over billing, delivery, and when the next box resumes.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-khwanchai-4174744.jpg" alt="Grocery bag handoff at a member pickup point" loading="lazy">
+                    <img src="../../assets/images/pexels-khwanchai-4174744.jpg" alt="Grocery bag handoff at a member pickup point" loading="lazy">
                     <figcaption>Matching the plan to the real week keeps the subscription useful instead of wasteful.</figcaption>
                 </figure>
                 <section>
@@ -2642,7 +2246,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'Why shorter food routes matter',
             intro: 'Shorter routes are not only about freshness. They affect timing, waste, pack quality, and how much room farms have to grow for real demand instead of broad speculation.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-artempodrez-5025664.jpg',
+                src: '../../assets/images/pexels-artempodrez-5025664.jpg',
                 alt: 'Route boxes loaded for a local delivery run'
             },
             previewTitle: 'Why shorter food routes matter',
@@ -2653,7 +2257,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>Longer routes usually require harder harvesting, more packaging, and more time between field and kitchen. Shorter routes allow the produce to be packed closer to its best eating window.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-khwanchai-4174744.jpg" alt="Member pickup handoff on a local route" loading="lazy">
+                    <img src="../../assets/images/pexels-khwanchai-4174744.jpg" alt="Member pickup handoff on a local route" loading="lazy">
                     <figcaption>Shorter routes keep produce closer to growers, pack teams, and members in the same weekly loop.</figcaption>
                 </figure>
                 <section>
@@ -2693,7 +2297,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: 'Spring market dates and member tasting table',
             intro: 'The CSA works best when the box is not the only connection. Seasonal tastings, pickup-day conversations, and simple field events help members understand what is changing and why.',
             heroImage: {
-                src: '../../assets/images/blog details imgs/pexels-yankrukov-5479515.jpg',
+                src: '../../assets/images/pexels-yankrukov-5479515.jpg',
                 alt: 'Family visiting a greenhouse during a seasonal farm event'
             },
             previewTitle: 'Spring market dates and member tasting table',
@@ -2704,7 +2308,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p>A tasting table or short grower conversation helps members connect the produce in the box to what is happening in the field. That context often changes how the box gets used at home.</p>
                 </section>
                 <figure>
-                    <img src="../../assets/images/blog details imgs/pexels-khwanchai-4174744.jpg" alt="Produce handoff during a community pickup event" loading="lazy">
+                    <img src="../../assets/images/pexels-khwanchai-4174744.jpg" alt="Produce handoff during a community pickup event" loading="lazy">
                     <figcaption>Simple pickup-day moments often create the strongest connection between members and the route.</figcaption>
                 </figure>
                 <section>
@@ -2866,15 +2470,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* =============================================================================
-   17. CART PAGE DETAILS
-   =============================================================================
-   Purpose: Keeps the standalone cart page in sync with the selected CSA plan
-   Features:
-   - Reads the plan from ?plan=small|family|fruit|vegetable
-   - Updates plan details, subscription notes, and close/checkout links
-   - Calculates quantity, add-ons, delivery fees, tax, and total
-================================================================================ */
+
 
 document.addEventListener('DOMContentLoaded', function() {
     const cartRoot = document.querySelector('.cart-page .cart-modal');
@@ -3087,33 +2683,3 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
 });
-
-/* =============================================================================
-   18. AUTH PAGE NOTE
-   =============================================================================
-   Purpose: Documents that the auth pages rely on native form behavior
-   Notes:
-   - Login and register pages use standalone HTML forms without page-specific JS
-   - Shared global scripts still load safely for consistency across the project
-================================================================================ */
-
-/* =============================================================================
-   19. CONTACT PAGE NOTE
-   =============================================================================
-   Purpose: Documents that the contact page relies on native HTML behavior
-   Notes:
-   - No page-specific JavaScript is required for the contact form layout
-   - FAQ preview uses native <details>/<summary> interactions
-   - Shared newsletter validation and site navigation behavior still apply
-================================================================================ */
-
-/* =============================================================================
-   END OF JAVASCRIPT
-   =============================================================================
-
-   For questions or issues, please refer to:
-   - INSTALLATION.md for setup instructions
-   - CUSTOMIZATION.md for customization options
-   - README.md for project overview
-
-================================================================================ */

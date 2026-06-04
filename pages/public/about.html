@@ -1,93 +1,41 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - ABOUT PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Brand story, values, team, farm process, and contact details
-                  for the Pure Fields CSA experience
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, SEO, fonts, styles
-      2. Skip Link - Accessibility skip navigation
-      3. Navigation - Main site navigation with mobile menu
-      4. Story Section - Intro, imagery, and community stats
-      5. Quality Section - Values and growing standards
-      6. Team Section - Local team and farm specialists
-      7. Process Section - How produce moves from field to member
-      8. Contact Section - Location, contact details, and socials
-      9. Footer - Site footer with links and newsletter form
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <!-- Viewport meta tag is essential for responsive design - do not remove -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Search engine optimization meta tags
-          Update: Replace https://purefields.com with your actual domain
-    ======================================== -->
     <meta name="description" content="Learn about Pure Fields, our local farm partners, growing values, subscription process, and the people behind our weekly CSA produce boxes.">
     <meta name="keywords" content="about Pure Fields, local farm, CSA team, organic produce, community supported agriculture, farm story">
     <meta name="author" content="Pure Fields">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://purefields.com/about.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://purefields.com/about.html">
     <meta property="og:title" content="About Pure Fields | Local Farm and CSA Story">
     <meta property="og:description" content="Meet the growers, team, and farm practices behind the Pure Fields CSA program.">
-    <meta property="og:image" content="../../assets/images/About us imgs/pexels-gustavo-fring-4920235.jpg">
+    <meta property="og:image" content="../../assets/images/pexels-gustavo-fring-4920235.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://purefields.com/about.html">
     <meta property="twitter:title" content="About Pure Fields | Local Farm and CSA Story">
     <meta property="twitter:description" content="Meet the growers, team, and farm practices behind the Pure Fields CSA program.">
-    <meta property="twitter:image" content="../../assets/images/About us imgs/pexels-gustavo-fring-4920235.jpg">
+    <meta property="twitter:image" content="../../assets/images/pexels-gustavo-fring-4920235.jpg">
 
     <title>About Pure Fields | Local Farm and CSA Story</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet (Right-to-Left languages) -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 
-    <!-- ========================================
-          JSON-LD STRUCTURED DATA (SEO)
-    ======================================== -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -112,7 +60,7 @@
         },
         "openingHours": "Mo-Fr 08:00-18:00",
         "priceRange": "$$",
-        "image": "https://purefields.com/assets/images/About us imgs/pexels-gustavo-fring-4920235.jpg",
+        "image": "https://purefields.com/assets/images/pexels-gustavo-fring-4920235.jpg",
         "sameAs": [
             "https://facebook.com/purefields",
             "https://instagram.com/purefields",
@@ -123,21 +71,8 @@
 </head>
 <body class="about-page">
 
-    <!-- ========================================
-          2. SKIP LINK (Accessibility)
-          ========================================
-          Purpose: Allows keyboard users to skip navigation and go directly to main content
-          Related CSS: .skip-link styles in style.css
-    ======================================== -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========================================
-          3. NAVIGATION SECTION
-          ========================================
-          Features: Fixed header, dropdown menus, mobile hamburger menu, theme toggle
-          Related JS: mobile-menu-toggle, theme-toggle, rtl-toggle handlers
-          Related CSS: .site-nav, .desktop-menu, .mobile-menu styles
-    ======================================== -->
     <nav class="site-nav" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-row">
@@ -213,19 +148,7 @@
         </div>
     </nav>
 
-    <!-- ========================================
-          4. MAIN CONTENT AREA
-          ========================================
-          Purpose: About page content wrapper and skip-link target
-          Accessibility: Establishes a clear reading order for story, values, team, process, and contact sections
-    ======================================== -->
     <main id="main-content" class="about-main" tabindex="-1">
-        <!-- ========================================
-              5. STORY SECTION
-              ========================================
-              Purpose: Introduces the Pure Fields mission, origin, and community scale
-              Accessibility: Hero copy and supporting stats are grouped in a clear semantic order
-        ======================================== -->
         <section class="story-section" aria-labelledby="story-title">
             <div class="about-shell story-shell">
                 <div class="story-intro">
@@ -243,7 +166,7 @@
                     <div class="story-left">
                         <img
                             class="story-image story-image-wide"
-                            src="../../assets/images/About us imgs/pexels-gustavo-fring-4920235.jpg"
+                            src="../../assets/images/pexels-gustavo-fring-4920235.jpg"
                             alt="Rows of seasonal crops growing at a local farm"
                         >
 
@@ -255,7 +178,7 @@
                     <div class="story-right">
                         <img
                             class="story-image story-image-tall"
-                            src="../../assets/images/About us imgs/pexels-gustavo-fring-4975349.jpg"
+                            src="../../assets/images/pexels-gustavo-fring-4975349.jpg"
                             alt="Farmer carrying freshly harvested produce"
                         >
                     </div>
@@ -285,12 +208,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              6. QUALITY SECTION
-              ========================================
-              Purpose: Explains the standards behind the Pure Fields sourcing model
-              Accessibility: Four value cards keep each principle readable and easy to scan
-        ======================================== -->
         <section class="quality-section" aria-labelledby="quality-title">
             <div class="about-shell quality-container">
                 <div class="quality-badge">
@@ -375,12 +292,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              7. TEAM SECTION
-              ========================================
-              Purpose: Introduces the people responsible for sourcing, logistics, and member care
-              Accessibility: Each team card keeps image, role, summary, and social links in one article
-        ======================================== -->
         <section class="farm-experts-section" aria-labelledby="team-title">
             <div class="about-shell farm-experts-container">
                 <div class="about-section-heading">
@@ -391,7 +302,7 @@
                 <div class="farm-experts-grid">
                     <article class="expert-card">
                         <div class="expert-image-card">
-                            <img src="../../assets/images/About us imgs/pexels-gustavo-fring-5622481.jpg" alt="Field operations lead working inside a greenhouse tunnel">
+                            <img src="../../assets/images/pexels-gustavo-fring-5622481.jpg" alt="Field operations lead working inside a greenhouse tunnel">
                         </div>
                         <div class="expert-info-card">
                             <h3 class="expert-name">Nazar Reed</h3>
@@ -409,7 +320,7 @@
 
                     <article class="expert-card">
                         <div class="expert-image-card">
-                            <img src="../../assets/images/About us imgs/pexels-anntarazevich-7299958.jpg" alt="Community sourcing manager preparing vegetables for member orders">
+                            <img src="../../assets/images/pexels-anntarazevich-7299958.jpg" alt="Community sourcing manager preparing vegetables for member orders">
                         </div>
                         <div class="expert-info-card">
                             <h3 class="expert-name">Linda Gold</h3>
@@ -427,7 +338,7 @@
 
                     <article class="expert-card">
                         <div class="expert-image-card">
-                            <img src="../../assets/images/About us imgs/pexels-airamdphoto-28453997.jpg" alt="Member experience coordinator carrying a reusable farm tote">
+                            <img src="../../assets/images/pexels-airamdphoto-28453997.jpg" alt="Member experience coordinator carrying a reusable farm tote">
                         </div>
                         <div class="expert-info-card">
                             <h3 class="expert-name">Esther Howard</h3>
@@ -445,7 +356,7 @@
 
                     <article class="expert-card">
                         <div class="expert-image-card">
-                            <img src="../../assets/images/About us imgs/pexels-rdne-8540256.jpg" alt="Packing and route manager checking fresh vegetables">
+                            <img src="../../assets/images/pexels-rdne-8540256.jpg" alt="Packing and route manager checking fresh vegetables">
                         </div>
                         <div class="expert-info-card">
                             <h3 class="expert-name">Guy Hawkins</h3>
@@ -464,12 +375,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              8. OUR PROCESS SECTION
-              ========================================
-              Purpose: Shows how Pure Fields moves produce from harvest to member delivery
-              Accessibility: Each step is presented as a separate card with image, step number, and summary
-        ======================================== -->
         <section class="process-section" aria-labelledby="process-title">
             <div class="about-shell process-container">
                 <div class="process-header">
@@ -502,21 +407,21 @@
 
                 <div class="process-grid">
                     <article class="process-card">
-                        <img src="../../assets/images/About us imgs/pexels-nikolaeva-nastia-3312562-18089143.jpg" alt="Grower checking greenhouse crops before route planning">
+                        <img src="../../assets/images/pexels-nikolaeva-nastia-3312562-18089143.jpg" alt="Grower checking greenhouse crops before route planning">
                         <div class="process-step">1</div>
                         <h3>We plan around what is strongest in the field.</h3>
                         <p>Weekly packing starts with crop readiness, route timing, and what nearby growers can deliver at peak quality.</p>
                     </article>
 
                     <article class="process-card">
-                        <img src="../../assets/images/About us imgs/pexels-cottonbro-6591154.jpg" alt="Produce sorted and staged for member orders">
+                        <img src="../../assets/images/pexels-cottonbro-6591154.jpg" alt="Produce sorted and staged for member orders">
                         <div class="process-step">2</div>
                         <h3>We pack by route, not by warehouse shelf life.</h3>
                         <p>Boxes are assembled close to delivery windows so contents feel fresh, seasonal, and worth subscribing to repeatedly.</p>
                     </article>
 
                     <article class="process-card">
-                        <img src="../../assets/images/About us imgs/pexels-alena-evseenko-660538512-27468913.jpg" alt="Member pickup and produce handoff preparation">
+                        <img src="../../assets/images/pexels-alena-evseenko-660538512-27468913.jpg" alt="Member pickup and produce handoff preparation">
                         <div class="process-step">3</div>
                         <h3>We deliver or stage pickup with dashboard support.</h3>
                         <p>Members can manage timing, address changes, skips, and future renewals without needing manual back-and-forth every week.</p>
@@ -525,16 +430,10 @@
             </div>
         </section>
 
-        <!-- ========================================
-              9. CONTACT DETAILS SECTION
-              ========================================
-              Purpose: Gives direct contact, address, and social channels for the farm team
-              Accessibility: Contact rows are grouped by label and value for easier scanning and narration
-        ======================================== -->
         <section class="farm-contact" aria-labelledby="contact-title">
             <div class="about-shell farm-contact__inner">
                 <div class="farm-contact__image-wrap">
-                    <img src="../../assets/images/About us imgs/pexels-fauxels-3184357.jpg" alt="Pure Fields support team coordinating member questions">
+                    <img src="../../assets/images/pexels-fauxels-3184357.jpg" alt="Pure Fields support team coordinating member questions">
                 </div>
 
                 <div class="farm-contact__content">
@@ -580,13 +479,6 @@
         </section>
     </main>
 
-    <!-- ===================================================================
-          10. FOOTER SECTION
-          ========================================
-          Features: Brand info, quick links, support links, newsletter form
-          Related JS: Newsletter form validation in main.js
-          Related CSS: .farm-footer styles in style.css
-    ========================================================================= -->
     <footer class="farm-footer" role="contentinfo">
         <div class="farm-footer-inner">
             <div class="farm-col brand-col">
@@ -643,13 +535,6 @@
                 <div class="line" aria-hidden="true"></div>
                 <p>Subscribe to get the latest updates on fresh produce and special offers.</p>
 
-                <!-- ========================================
-                      NEWSLETTER FORM WITH VALIDATION
-                      ========================================
-                      Features: Email validation, error/success states
-                      Related JS: Form validation in main.js Section 8
-                      Related CSS: .newsletter-form styles in style.css
-                ======================================== -->
                 <form class="newsletter-form" id="newsletter-form" aria-label="Subscribe to newsletter">
                     <div class="form-group">
                         <input
@@ -669,7 +554,6 @@
         </div>
     </footer>
 
-    <!-- Main JavaScript -->
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>

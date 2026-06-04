@@ -1,31 +1,9 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - LOGIN PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Focused popup-style login page for returning CSA members
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, fonts, styles
-      2. Auth Shell - Standalone centered modal wrapper
-      3. Popup Header - Brand, title, and supporting line
-      4. Login Form - Email, password, forgot password, and sign in
-      5. Footer Switch - Link to registration page
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. HEAD SECTION
-          ========================================
-          Description: Metadata, fonts, and shared site styles
-    ======================================== -->
     <meta name="description" content="Sign in to manage your Pure Fields subscription, delivery details, and weekly farm box preferences.">
     <meta name="robots" content="noindex, nofollow">
 
@@ -41,21 +19,9 @@
 </head>
 <body class="auth-page login-page">
 
-    <!-- ========================================
-          2. AUTH SHELL SECTION
-          ========================================
-          Purpose: Creates a standalone popup-style auth layout
-          Accessibility: Main content is the only focus area on the page
-    ======================================== -->
     <main id="main-content" class="auth-shell" tabindex="-1">
         <section class="auth-card" aria-labelledby="auth-title">
 
-            <!-- ========================================
-                  3. POPUP HEADER SECTION
-                  ========================================
-                  Purpose: Shows brand identity and login context
-                  Accessibility: Uses one clear page heading
-            ======================================== -->
             <header class="auth-header">
                 <a href="../public/index.html" class="auth-logo" aria-label="Go to Pure Fields home page">
                     <i class="material-icons" aria-hidden="true">eco</i>
@@ -68,12 +34,6 @@
                 </div>
             </header>
 
-            <!-- ========================================
-                  4. LOGIN FORM SECTION
-                  ========================================
-                  Purpose: Lets returning members sign in quickly
-                  Accessibility: Uses labeled fields and a visible recovery link
-            ======================================== -->
             <form class="auth-form" action="../dashboards/user-dashboard.html" method="get" aria-label="Login form">
                 <div class="auth-form__field">
                     <label for="login-email">Email</label>
@@ -119,12 +79,6 @@
                 </div>
             </form>
 
-            <!-- ========================================
-                  5. FOOTER SWITCH SECTION
-                  ========================================
-                  Purpose: Moves first-time users into the register flow
-                  Accessibility: Keeps the alternate path visible below the form
-            ======================================== -->
             <footer class="auth-footer">
                 <p>New here? <a href="register.html">Create an account</a></p>
                 <p class="auth-footer__note">Review our <a href="../public/privacy-policy.html">Privacy Policy</a> and <a href="../public/terms-and-conditions.html">Terms &amp; Conditions</a>.</p>

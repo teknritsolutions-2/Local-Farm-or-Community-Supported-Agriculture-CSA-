@@ -1,105 +1,45 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - CONTACT PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Contact page for CSA members, delivery support, pickup help,
-                  dashboard assistance, and general farm inquiries
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, SEO, fonts, styles
-      2. Skip Link - Accessibility skip navigation
-      3. Navigation - Main site navigation with mobile menu
-      4. Main Content Area - Contact and support page wrapper
-      5. Contact Hero - Intro copy and quick support overview
-      6. Contact Form and Direct Contact - Form, support details, and response times
-      7. Farm Location and Pickup Points - Map, address, and pickup information
-      8. Footer - Site footer with links and newsletter form
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Search engine optimization meta tags
-          Update: Replace https://purefields.com with your actual domain
-    ======================================== -->
     <meta name="description" content="Contact Pure Fields for subscription help, delivery issues, pickup questions, billing support, and farm partnership inquiries.">
     <meta name="keywords" content="contact farm, CSA support, delivery help, pickup support, billing support, farm contact">
     <meta name="author" content="Pure Fields">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://purefields.com/contact-us.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://purefields.com/contact-us.html">
     <meta property="og:title" content="Contact Us | Pure Fields">
     <meta property="og:description" content="Get in touch with the Pure Fields farm team for delivery help, subscription support, pickup questions, and farm inquiries.">
-    <meta property="og:image" content="../../assets/images/About us imgs/pexels-rdne-8540256.jpg">
+    <meta property="og:image" content="../../assets/images/pexels-rdne-8540256.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://purefields.com/contact-us.html">
     <meta property="twitter:title" content="Contact Us | Pure Fields">
     <meta property="twitter:description" content="Reach the Pure Fields farm team for delivery, pickup, billing, and subscription support.">
-    <meta property="twitter:image" content="../../assets/images/About us imgs/pexels-rdne-8540256.jpg">
+    <meta property="twitter:image" content="../../assets/images/pexels-rdne-8540256.jpg">
 
     <title>Contact Us | Pure Fields</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 </head>
 <body class="contact-page">
 
-    <!-- ========================================
-          2. SKIP LINK (Accessibility)
-          ========================================
-          Purpose: Allows keyboard users to skip navigation and go directly to main content
-          Related CSS: .skip-link styles in style.css
-    ======================================== -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========================================
-          3. NAVIGATION SECTION
-          ========================================
-          Features: Fixed header, dropdown menus, mobile hamburger menu, theme toggle
-          Related JS: mobile-menu-toggle, theme-toggle, rtl-toggle handlers
-          Related CSS: .site-nav, .desktop-menu, .mobile-menu styles
-    ======================================== -->
     <nav class="site-nav" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-row">
@@ -175,20 +115,8 @@
         </div>
     </nav>
 
-    <!-- ========================================
-          4. MAIN CONTENT AREA
-          ========================================
-          Purpose: Contact and support content for members, prospects, and partners
-          Accessibility: Skip link target for keyboard and screen-reader users
-    ======================================== -->
     <main id="main-content" class="contact-main" tabindex="-1">
 
-        <!-- ========================================
-              5. CONTACT HERO SECTION
-              ========================================
-              Purpose: Introduces the support page and highlights the main support paths
-              Accessibility: Uses one H1 and short supporting summaries
-        ======================================== -->
         <section class="contact-hero" aria-labelledby="contact-hero-title">
             <div class="contact-shell">
                 <div class="contact-hero__grid">
@@ -209,12 +137,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              6. CONTACT FORM AND DIRECT CONTACT SECTION
-              ========================================
-              Purpose: Gives visitors a clear form plus direct support channels
-              Accessibility: Uses labels, grouped fields, and clear support summaries
-        ======================================== -->
         <section class="contact-support" aria-labelledby="contact-support-title">
             <div class="contact-shell">
                 <article class="contact-form-card contact-form-card--combined">
@@ -291,12 +213,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              7. FARM LOCATION AND PICKUP LOCATIONS SECTION
-              ========================================
-              Purpose: Shares the main farm address, map, and pickup points
-              Accessibility: Keeps location details readable outside the map embed
-        ======================================== -->
         <section class="contact-location" aria-labelledby="contact-location-title">
             <div class="contact-shell">
                 <article class="contact-map-card contact-map-card--combined contact-map-card--wide">
@@ -331,13 +247,6 @@
         </section>
     </main>
 
-    <!-- ========================================
-          10. FOOTER SECTION
-          ========================================
-          Features: Brand info, quick links, support links, newsletter form
-          Related JS: Newsletter form validation in main.js
-          Related CSS: .farm-footer styles in style.css
-    ======================================== -->
     <footer class="farm-footer" role="contentinfo">
         <div class="farm-footer-inner">
             <div class="farm-col brand-col">
@@ -412,7 +321,6 @@
         </div>
     </footer>
 
-    <!-- Main JavaScript -->
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>

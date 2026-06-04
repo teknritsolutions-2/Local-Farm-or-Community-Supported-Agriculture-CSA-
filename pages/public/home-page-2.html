@@ -1,94 +1,41 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - HOME PAGE 2
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Alternative homepage with hero, organic showcase, products,
-                  trust section, testimonials, and articles sections
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, SEO, fonts, styles
-      2. Skip Link - Accessibility skip navigation
-      3. Navigation - Main site navigation with mobile menu
-      4. Hero Section - Full-screen hero with background image
-      5. Organic Showcase - Feature cards and statistics
-      6. Products Section - Product cards grid
-      7. Trust Section - Trust-building content with stats
-      8. Testimonials - Customer testimonials slider
-      9. Articles Section - Latest articles and news
-      10. Footer - Site footer with links and newsletter form
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <!-- Viewport meta tag is essential for responsive design - do not remove -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Search engine optimization meta tags
-          Update: Replace https://purefields.com with your actual domain
-    ======================================== -->
     <meta name="description" content="Explore Pure Fields Home Page 2 with seasonal produce highlights, trust-building farm content, member testimonials, and fresh weekly product selections.">
     <meta name="keywords" content="organic farm, CSA, community supported agriculture, local produce, organic vegetables, sustainable farming">
     <meta name="author" content="Pure Fields">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://purefields.com/home-page-2.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://purefields.com/home-page-2.html">
     <meta property="og:title" content="Pure Fields Home Page 2 | Seasonal Organic Produce">
     <meta property="og:description" content="Explore seasonal produce, farm trust signals, customer reviews, and weekly organic highlights from Pure Fields.">
-    <meta property="og:image" content="../../assets/images/Index page imgs/pexels-chi-n-ba-3626645-33933801.jpg">
+    <meta property="og:image" content="../../assets/images/pexels-chi-n-ba-3626645-33933801.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://purefields.com/home-page-2.html">
     <meta property="twitter:title" content="Pure Fields Home Page 2 | Seasonal Organic Produce">
     <meta property="twitter:description" content="Explore seasonal produce, farm trust signals, customer reviews, and weekly organic highlights from Pure Fields.">
-    <meta property="twitter:image" content="../../assets/images/Home-page-2 imgs/pexels-valeriya-1510692.jpg">
+    <meta property="twitter:image" content="../../assets/images/pexels-valeriya-1510692.jpg">
 
     <title>Pure Fields Home Page 2 | Seasonal Organic Produce</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet (Right-to-Left languages) -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 
-    <!-- ========================================
-          JSON-LD STRUCTURED DATA (SEO)
-    ======================================== -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -124,26 +71,11 @@
 </head>
 <body class="home-page-2">
 
-    <!-- ========================================
-          2. SKIP LINK (Accessibility)
-          ========================================
-          Purpose: Allows keyboard users to skip navigation and go directly to main content
-          Related CSS: .skip-link styles in style.css
-    ======================================== -->
-    <!-- Skip to main content for screen readers -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========================================
-          3. NAVIGATION SECTION
-          ========================================
-          Features: Fixed header, dropdown menus, mobile hamburger menu, theme toggle
-          Related JS: mobile-menu-toggle, theme-toggle, rtl-toggle handlers
-          Related CSS: .site-nav, .desktop-menu, .mobile-menu styles
-    ======================================== -->
     <nav class="site-nav" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-row">
-                <!-- Logo -->
                 <a href="index.html" class="nav-logo" aria-label="Pure Fields - Home">
                     <i class="material-icons" aria-hidden="true">eco</i>
                     <div class="logo-text">
@@ -151,7 +83,6 @@
                     </div>
                 </a>
 
-                <!-- Desktop Menu -->
                 <ul class="desktop-menu" role="menubar">
                     <li class="dropdown" role="none">
                         <a href="#" class="active" role="menuitem" aria-haspopup="true" aria-expanded="false">Home <i class="material-icons" aria-hidden="true">expand_more</i></a>
@@ -173,7 +104,6 @@
                     </li>
                 </ul>
 
-                <!-- Nav Actions -->
                 <div class="nav-actions">
                     <button id="theme-toggle" class="nav-btn" aria-label="Toggle dark/light theme" aria-pressed="false">
                         <i class="material-icons" aria-hidden="true">light_mode</i>
@@ -194,7 +124,6 @@
                 </div>
             </div>
 
-            <!-- Mobile Menu -->
             <ul id="mobile-menu" class="mobile-menu hidden" role="menu" aria-label="Mobile navigation">
                 <li class="dropdown" role="none">
                     <a href="#" class="active" role="menuitem" aria-haspopup="true">Home <i class="material-icons" aria-hidden="true">expand_more</i></a>
@@ -219,21 +148,8 @@
         </div>
     </nav>
 
-    <!-- ========================================
-          MAIN CONTENT AREA
-          ========================================
-          Purpose: Contains all main page sections
-          ID: main-content is used for skip link navigation
-    ======================================== -->
     <main id="main-content" tabindex="-1" role="main">
 
-    <!-- ========================================
-          4. HERO SECTION
-          ========================================
-          Features: Full-width hero with background image, headline, call-to-action button
-          Related JS: Theme and RTL toggle handlers (in main navigation)
-          Related CSS: .farm-hero styles in style.css
-    ======================================== -->
     <section class="farm-hero" aria-labelledby="farm-hero-title">
         <div class="container">
             <div class="farm-hero__grid">
@@ -250,7 +166,7 @@
                     </div>
                 </div>
 <figure class="farm-hero__media">
-                    <img src="../../assets/images/Home-page-2 imgs/pexels-valeriya-1510692.jpg" alt="Fresh organic carrots harvested in a farm field at sunset">
+                    <img src="../../assets/images/pexels-valeriya-1510692.jpg" alt="Fresh organic carrots harvested in a farm field at sunset">
                 </figure>
             </div>
             <div class="farm-points" aria-label="CSA membership highlights">
@@ -270,13 +186,6 @@
         </div>
     </section>
 
-    <!-- ========================================
-          5. ORGANIC SHOWCASE SECTION
-          ========================================
-          Features: Feature cards with icons, statistics grid, call-to-action button
-          Related JS: None (static content)
-          Related CSS: .organic-showcase styles in style.css
-    ======================================== -->
     <section class="organic-showcase" aria-labelledby="organic-showcase-title">
         <div class="organic-showcase__container">
             <div class="organic-showcase__top">
@@ -350,13 +259,6 @@
         </div>
     </section>
 
-    <!-- ========================================
-          6. PRODUCTS SECTION
-          ========================================
-          Features: Featured subscription spotlight with supporting plan cards
-          Related JS: Shared navigation only; product links route to subscription detail pages
-          Related CSS: .products-section styles in style.css
-    ======================================== -->
     <section class="products-section" id="products" aria-labelledby="products-title">
         <div class="products-section__container">
             <div class="products-section__header">
@@ -484,13 +386,6 @@
         </div>
     </section>
 
-    <!-- ========================================
-          7. TRUST & RELATIONSHIPS SECTION
-          ========================================
-          Features: Trust-building content with icons, statistics, and images
-          Related JS: None (static content)
-          Related CSS: .trust-section styles in style.css
-    ======================================== -->
     <section class="trust-section" aria-labelledby="trust-section-title">
         <div class="trust-section__container">
             <div class="trust-section__content">
@@ -537,19 +432,11 @@
                 </div>
             </div>
 <div class="trust-section__media">
-                <img src="../../assets/images/Home-page-2 imgs/pexels-nadezhda-moryak-4409250.jpg" alt="Fresh vegetables including mushrooms, tomatoes, peppers, and garlic arranged together" class="trust-section__image">
+                <img src="../../assets/images/pexels-nadezhda-moryak-4409250.jpg" alt="Fresh vegetables including mushrooms, tomatoes, peppers, and garlic arranged together" class="trust-section__image">
             </div>
         </div>
     </section>
 
-    <!-- ========================================
-          8. TESTIMONIALS SECTION
-          ========================================
-          Features: Customer testimonials slider carousel
-          Accessibility: Uses aria-live="polite" for screen readers
-          Related JS: Testimonial slider functionality in main.js
-          Related CSS: .testimonials-section styles in style.css
-    ======================================== -->
     <section class="testimonials-section" aria-labelledby="testimonials-title">
         <div class="testimonials-section__container">
             <div class="testimonials-section__header">
@@ -562,7 +449,7 @@
                 <div class="testimonials-slider__track">
                     <article class="testimonial-card">
                         <div class="testimonial-card__media">
-                            <img src="../../assets/images/Home-page-2 imgs/pexels-dario-moscato-56316545-7860654.jpg" alt="Portrait of Leslie Alexander" class="testimonial-card__image">
+                            <img src="../../assets/images/pexels-dario-moscato-56316545-7860654.jpg" alt="Portrait of Leslie Alexander" class="testimonial-card__image">
                         </div>
                         <div class="testimonial-card__content">
                             <p class="testimonial-card__brand">Pure Fields Farm</p>
@@ -577,7 +464,7 @@
                     </article>
                     <article class="testimonial-card">
                         <div class="testimonial-card__media">
-                            <img src="../../assets/images/Home-page-2 imgs/pexels-nikolai-kyrychenko-30668236-6942776.jpg" alt="Portrait of Sarah Mitchell" class="testimonial-card__image">
+                            <img src="../../assets/images/pexels-nikolai-kyrychenko-30668236-6942776.jpg" alt="Portrait of Sarah Mitchell" class="testimonial-card__image">
                         </div>
                         <div class="testimonial-card__content">
                             <p class="testimonial-card__brand">Green Earth Kitchen</p>
@@ -592,7 +479,7 @@
                     </article>
                     <article class="testimonial-card">
                         <div class="testimonial-card__media">
-                            <img src="../../assets/images/Home-page-2 imgs/pexels-wizprout-digital-1151918270-24551876.jpg" alt="Portrait of Daniel Carter" class="testimonial-card__image">
+                            <img src="../../assets/images/pexels-wizprout-digital-1151918270-24551876.jpg" alt="Portrait of Daniel Carter" class="testimonial-card__image">
                         </div>
                         <div class="testimonial-card__content">
                             <p class="testimonial-card__brand">Farm Fresh Co.</p>
@@ -618,13 +505,6 @@
         </div>
     </section>
 
-    <!-- ========================================
-          9. BLOG SECTION
-          ========================================
-          Features: Featured article with image, article list with thumbnails
-          Related JS: None (static content)
-          Related CSS: .blog-section styles in style.css
-    ======================================== -->
     <section class="blog-section" aria-labelledby="blog-section-title">
         <div class="blog-section__container">
             <div class="blog-section__header">
@@ -648,7 +528,7 @@
             <div class="articles-layout">
                 <article class="featured-article">
                     <a href="blog-details.html?article=weekly-box" class="featured-article__image-link" aria-label="Read article about this week's CSA box">
-                        <img src="../../assets/images/blog imgs/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce laid out for the weekly CSA box" class="featured-article__image">
+                        <img src="../../assets/images/pexels-n-voitkevich-5425794.jpg" alt="Seasonal produce laid out for the weekly CSA box" class="featured-article__image">
                     </a>
                     <div class="featured-article__content">
                         <div class="article-meta">
@@ -680,7 +560,7 @@
                 <div class="article-list">
                     <article class="article-item">
                         <a href="blog-details.html?article=store-leafy-greens" class="article-item__image-link" aria-label="Read article about storing leafy greens longer">
-                            <img src="../../assets/images/blog imgs/pexels-damir-mijailovic-1921088-5542250.jpg" alt="Fresh basil prepared for storage and longer shelf life" class="article-item__image">
+                            <img src="../../assets/images/pexels-damir-mijailovic-1921088-5542250.jpg" alt="Fresh basil prepared for storage and longer shelf life" class="article-item__image">
                         </a>
                         <div class="article-item__content">
                             <div class="article-meta">
@@ -711,7 +591,7 @@
                     </article>
                     <article class="article-item">
                         <a href="blog-details.html?article=family-box-dinners" class="article-item__image-link" aria-label="Read article about meal ideas from one family box">
-                            <img src="../../assets/images/blog imgs/pexels-farhad-5713732.jpg" alt="Fresh produce plated for an easy weeknight meal" class="article-item__image">
+                            <img src="../../assets/images/pexels-farhad-5713732.jpg" alt="Fresh produce plated for an easy weeknight meal" class="article-item__image">
                         </a>
                         <div class="article-item__content">
                             <div class="article-meta">
@@ -741,7 +621,7 @@
                     </article>
                     <article class="article-item">
                         <a href="blog-details.html?article=pause-skip-week" class="article-item__image-link" aria-label="Read article about pausing, skipping, or upgrading membership">
-                            <img src="../../assets/images/blog imgs/pexels-valeri-mak-2319397-8523085.jpg" alt="Member checking CSA schedule updates on a phone" class="article-item__image">
+                            <img src="../../assets/images/pexels-valeri-mak-2319397-8523085.jpg" alt="Member checking CSA schedule updates on a phone" class="article-item__image">
                         </a>
                         <div class="article-item__content">
                             <div class="article-meta">
@@ -775,15 +655,7 @@
         </div>
     </section>
 
-    </main> <!-- End Main Content -->
-
-    <!-- ========================================
-          10. FOOTER SECTION
-          ========================================
-          Features: Brand info, quick links, support links, newsletter form
-          Related JS: Newsletter form validation in main.js
-          Related CSS: .farm-footer styles in style.css
-    ======================================== -->
+    </main>
     <footer class="farm-footer" role="contentinfo">
         <div class="farm-footer-inner">
             <div class="farm-col brand-col">
@@ -858,7 +730,6 @@
         </div>
     </footer>
 
-    <!-- Main JavaScript -->
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>

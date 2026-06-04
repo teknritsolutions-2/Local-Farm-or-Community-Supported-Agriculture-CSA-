@@ -36,7 +36,7 @@ Before you begin, ensure your system meets the following requirements:
    ```bash
    # If using git
    git clone <repository-url>
-   
+
    # Or download the ZIP file and extract it
    ```
 
@@ -66,7 +66,7 @@ Before you begin, ensure your system meets the following requirements:
    ```bash
    # Python 3
    python -m http.server 8000
-   
+
    # Or with Python 3 explicitly
    python3 -m http.server 8000
    ```
@@ -125,8 +125,7 @@ Local Farm or Community Supported Agriculture (CSA)/
 │
 ├── robots.txt                # Search engine instructions
 ├── sitemap.xml               # XML sitemap
-├── README.md                 # Project readme
-└── TODO.md                   # Project tasks
+└── README.md                 # Project readme
 ```
 
 ---
@@ -241,4 +240,3 @@ For additional help or questions:
 
 **Last Updated:** January 2025
 **Version:** 1.0.0
-

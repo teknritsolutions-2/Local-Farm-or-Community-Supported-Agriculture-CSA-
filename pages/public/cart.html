@@ -1,82 +1,30 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - CART PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Standalone selected-plan checkout review page for CSA memberships
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, fonts, styles
-      2. Cart Modal Shell - Standalone cart wrapper without site nav/footer
-      3. Cart Header - Title, note, and close/back actions
-      4. Membership Summary - Selected plan details and quantity control
-      5. Checkout Summary - Price breakdown and final CTA
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Basic metadata for the standalone cart page
-    ======================================== -->
     <meta name="description" content="Review your selected CSA membership, adjust quantity, and continue to account setup.">
     <meta name="robots" content="noindex, nofollow">
 
     <title>Your CSA Cart | Pure Fields</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 </head>
 <body class="cart-page">
 
-    <!-- ========================================
-          2. CART MODAL SHELL
-          ========================================
-          Purpose: Large popup-style cart layout without site navbar or footer
-          Accessibility: Main content starts immediately for focused checkout review
-    ======================================== -->
     <main id="main-content" class="cart-modal" tabindex="-1">
 
-        <!-- ========================================
-              3. CART HEADER SECTION
-              ========================================
-              Purpose: Sets the cart context and provides lightweight exit actions
-              Accessibility: Uses a clear page H1 and simple back links
-        ======================================== -->
         <header class="cart-header" aria-labelledby="cart-title">
             <div class="cart-header__brand">
                 <a href="products.html" class="cart-header__logo" aria-label="Back to products">
@@ -142,7 +90,6 @@
         </div>
     </main>
 
-    <!-- Main JavaScript -->
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>

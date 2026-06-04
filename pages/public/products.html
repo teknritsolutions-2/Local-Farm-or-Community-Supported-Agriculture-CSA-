@@ -1,66 +1,21 @@
 <!DOCTYPE html>
-<!-- =============================================================================
-      PURE FIELDS - PRODUCTS PAGE
-      =============================================================================
-
-      Project: Local Farm & Community Supported Agriculture (CSA) Website
-      Version: 1.0.0
-      Description: Product catalog page with CSA plans, seasonal harvest details,
-                  delivery information, add-ons, sourcing highlights, and FAQ
-
-      Table of Contents:
-      ------------------
-      1. Head Section - Meta tags, SEO, fonts, styles
-      2. Skip Link - Accessibility skip navigation
-      3. Navigation - Main site navigation with mobile menu
-      4. Product Hero - Intro copy and primary CTAs
-      5. CSA Plans - Subscription card grid
-      6. Included Produce - Sample weekly box
-      7. Seasonal Availability - Harvest calendar
-      8. Delivery, Workflow, Add-ons, and Story
-      9. FAQ - Common product and membership questions
-      10. Footer - Site footer with links and newsletter form
-
-      Responsive Breakpoints:
-      -----------------------
-      - Desktop Large: 1200px+
-      - Desktop: 992px - 1199px
-      - Tablet: 768px - 991px
-      - Mobile: 480px - 767px
-      - Mobile Small: < 480px
-
-      Dependencies:
-      - Google Fonts: Poppins, Lora
-      - Material Icons (Google)
-      - Font Awesome 6.5.1
-
-================================================================================ -->
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <!-- Viewport meta tag is essential for responsive design - do not remove -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ========================================
-          1. SEO META TAGS
-          ========================================
-          Description: Search engine optimization meta tags
-          Update: Replace https://purefields.com with your actual domain
-    ======================================== -->
     <meta name="description" content="Browse Pure Fields CSA plans, sample weekly boxes, seasonal produce availability, delivery options, add-ons, and membership terms.">
     <meta name="keywords" content="organic farm, CSA, community supported agriculture, local produce, organic vegetables, sustainable farming">
     <meta name="author" content="Pure Fields">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://purefields.com/products.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://purefields.com/products.html">
     <meta property="og:title" content="Pure Fields Products - CSA Plans, Add-ons, and Seasonal Harvests">
     <meta property="og:description" content="Explore weekly produce boxes, add-ons, delivery details, and flexible CSA membership terms from Pure Fields.">
-    <meta property="og:image" content="../../assets/images/Products imgs/pexels-josh-hild-1270765-17564944.jpg">
+    <meta property="og:image" content="../../assets/images/pexels-josh-hild-1270765-17564944.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://purefields.com/products.html">
     <meta property="twitter:title" content="Pure Fields Products - CSA Plans, Add-ons, and Seasonal Harvests">
@@ -69,25 +24,17 @@
     <title>Products | Pure Fields - CSA Plans and Seasonal Produce</title>
     <link rel="icon" type="image/svg+xml" href="../../assets/images/pure-fields-favicon.svg">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 
-    <!-- Icon Libraries -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 
-    <!-- Dark Mode Stylesheet -->
     <link rel="stylesheet" href="../../assets/css/dark-mode.css">
 
-    <!-- RTL Stylesheet (Right-to-Left languages) -->
     <link rel="stylesheet" href="../../assets/css/rtl.css">
 
-    <!-- ========================================
-          JSON-LD STRUCTURED DATA (SEO)
-    ======================================== -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -112,7 +59,7 @@
         },
         "openingHours": "Mo-Fr 08:00-18:00",
         "priceRange": "$$",
-        "image": "https://purefields.com/assets/images/Products imgs/pexels-josh-hild-1270765-17564944.jpg",
+        "image": "https://purefields.com/assets/images/pexels-josh-hild-1270765-17564944.jpg",
         "sameAs": [
             "https://facebook.com/purefields",
             "https://instagram.com/purefields",
@@ -123,26 +70,11 @@
 </head>
 <body class="products-page">
 
-    <!-- ========================================
-          2. SKIP LINK (Accessibility)
-          ========================================
-          Purpose: Allows keyboard users to skip navigation and go directly to main content
-          Related CSS: .skip-link styles in style.css
-    ======================================== -->
-    <!-- Skip to main content for screen readers -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========================================
-          3. NAVIGATION SECTION
-          ========================================
-          Features: Fixed header, dropdown menus, mobile hamburger menu, theme toggle
-          Related JS: mobile-menu-toggle, theme-toggle, rtl-toggle handlers
-          Related CSS: .site-nav, .desktop-menu, .mobile-menu styles
-    ======================================== -->
     <nav class="site-nav" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-row">
-                <!-- Logo -->
                 <a href="index.html" class="nav-logo" aria-label="Pure Fields - Home">
                     <i class="material-icons" aria-hidden="true">eco</i>
                     <div class="logo-text">
@@ -150,7 +82,6 @@
                     </div>
                 </a>
 
-                <!-- Desktop Menu -->
                 <ul class="desktop-menu" role="menubar">
                     <li class="dropdown" role="none">
                         <a href="#" role="menuitem" aria-haspopup="true" aria-expanded="false">Home <i class="material-icons" aria-hidden="true">expand_more</i></a>
@@ -172,7 +103,6 @@
                     </li>
                 </ul>
 
-                <!-- Nav Actions -->
                 <div class="nav-actions">
                     <button id="theme-toggle" class="nav-btn" aria-label="Toggle dark/light theme" aria-pressed="false">
                         <i class="material-icons" aria-hidden="true">light_mode</i>
@@ -193,7 +123,6 @@
                 </div>
             </div>
 
-            <!-- Mobile Menu -->
             <ul id="mobile-menu" class="mobile-menu hidden" role="menu" aria-label="Mobile navigation">
                 <li class="dropdown" role="none">
                     <a href="#" role="menuitem" aria-haspopup="true">Home <i class="material-icons" aria-hidden="true">expand_more</i></a>
@@ -217,19 +146,7 @@
             </ul>
         </div>
     </nav>
-    <!-- ========================================
-          4. MAIN CONTENT AREA
-          ========================================
-          Purpose: Product catalog content for plans, delivery, and membership details
-          Accessibility: Skip link target for keyboard and screen-reader users
-    ======================================== -->
     <main id="main-content" class="csa-catalog live-content" tabindex="-1" role="main">
-        <!-- ========================================
-              5. PRODUCT HERO SECTION
-              ========================================
-              Purpose: Introduces the page with value proposition and primary CTAs
-              Accessibility: Uses a unique H1 and descriptive CTA link labels
-        ======================================== -->
         <section class="catalog-hero" aria-labelledby="catalog-hero-title">
             <div class="catalog-shell catalog-hero__grid">
                 <div class="catalog-hero__content">
@@ -252,7 +169,7 @@
                 <div class="catalog-hero__aside">
                     <figure class="catalog-hero__image-card">
                         <img
-                            src="../../assets/images/Products imgs/pexels-josh-hild-1270765-17564944.jpg"
+                            src="../../assets/images/pexels-josh-hild-1270765-17564944.jpg"
                             alt="Fresh fruit gathered from a local garden orchard"
                             loading="eager"
                         >
@@ -279,12 +196,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              6. CSA PLANS SECTION
-              ========================================
-              Purpose: Shows the main subscription options with price and audience fit
-              Accessibility: Plan cards are grouped under a single section heading
-        ======================================== -->
         <section id="plans" class="catalog-section catalog-plans" aria-labelledby="plans-title">
             <div class="catalog-shell">
                 <div class="catalog-section__header">
@@ -411,12 +322,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              7. WHAT'S INCLUDED SECTION
-              ========================================
-              Purpose: Displays a sample weekly box so members know what to expect
-              Accessibility: Image alt text describes the contents preview
-        ======================================== -->
         <section class="catalog-section catalog-included" aria-labelledby="included-title">
             <div class="catalog-shell catalog-included__grid">
                 <div class="catalog-section__header catalog-section__header--narrow">
@@ -430,7 +335,7 @@
                 <article class="catalog-sample-card">
                     <div class="catalog-sample-card__media">
                         <img
-                            src="../../assets/images/Products imgs/pexels-nc-farm-bureau-mark-2255920.jpg"
+                            src="../../assets/images/pexels-nc-farm-bureau-mark-2255920.jpg"
                             alt="Bushel baskets filled with seasonal vegetables and fruit"
                             loading="lazy"
                         >
@@ -462,12 +367,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              8. SEASONAL AVAILABILITY SECTION
-              ========================================
-              Purpose: Explains harvest rotation and seasonal product changes
-              Accessibility: Seasonal cards are simple readable content blocks
-        ======================================== -->
         <section id="seasonality" class="catalog-section catalog-season" aria-labelledby="season-title">
             <div class="catalog-shell">
                 <div class="catalog-section__header catalog-section__header--split">
@@ -506,12 +405,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              9. DELIVERY AND WORKFLOW SECTION
-              ========================================
-              Purpose: Covers route logistics and the dashboard-driven subscription flow
-              Accessibility: Uses list structures for easier scanning and narration
-        ======================================== -->
         <section class="catalog-section catalog-operations" aria-labelledby="delivery-title">
             <div class="catalog-shell catalog-operations__grid">
                 <article class="catalog-panel">
@@ -574,12 +467,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              10. ADD-ONS SECTION
-              ========================================
-              Purpose: Highlights optional extras members can attach to their box
-              Accessibility: Each add-on exposes name, short description, and price
-        ======================================== -->
         <section id="addons" class="catalog-section catalog-addons" aria-labelledby="addons-title">
             <div class="catalog-shell">
                 <div class="catalog-section__header catalog-section__header--split">
@@ -619,18 +506,12 @@
             </div>
         </section>
 
-        <!-- ========================================
-              11. SOURCING STORY SECTION
-              ========================================
-              Purpose: Builds trust with local-farm context and community impact data
-              Accessibility: Supporting images include alt text and text remains separate from images
-        ======================================== -->
         <section class="catalog-section catalog-story" aria-labelledby="story-title">
             <div class="catalog-shell catalog-story__grid">
                 <div class="catalog-story__media">
                     <img
                         class="catalog-story__image catalog-story__image--large"
-                        src="../../assets/images/Products imgs/pexels-liisbet-luup-121486327-34599045.jpg"
+                        src="../../assets/images/pexels-liisbet-luup-121486327-34599045.jpg"
                         alt="Home garden prepared for seasonal produce harvesting"
                         loading="lazy"
                     >
@@ -669,12 +550,6 @@
             </div>
         </section>
 
-        <!-- ========================================
-              12. FAQ SECTION
-              ========================================
-              Purpose: Answers common product and subscription questions
-              Accessibility: Native details/summary keeps the accordion keyboard accessible without JS
-        ======================================== -->
         <section class="catalog-section catalog-faq" aria-labelledby="faq-title">
             <div class="catalog-shell">
                 <div class="catalog-section__header catalog-section__header--split">
@@ -711,13 +586,6 @@
         </section>
     </main>
 
-    <!-- ========================================
-          10. FOOTER SECTION
-          ========================================
-          Features: Brand info, quick links, support links, newsletter form
-          Related JS: Newsletter form validation in main.js
-          Related CSS: .farm-footer styles in style.css
-    ======================================== -->
     <footer class="farm-footer" role="contentinfo">
         <div class="farm-footer-inner">
             <div class="farm-col brand-col">
@@ -792,7 +660,6 @@
         </div>
     </footer>
 
-    <!-- Main JavaScript -->
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>

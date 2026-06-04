@@ -30,7 +30,7 @@ The website uses CSS variables for easy color customization. Open `assets/css/st
     --primary-light: #4a8b78; /* Lighter shade for hover states */
     --primary-dark: #000000;  /* Darker shade for emphasis */
     --secondary: #4a8b78;     /* Secondary accent color */
-    
+
     /* ... other variables ... */
 }
 ```
@@ -192,34 +192,34 @@ Create a new HTML file based on this structure:
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- SEO Meta Tags -->
     <meta name="description" content="Your page description">
     <title>Your Page Title | Pure Fields</title>
-    
+
     <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-    
+
     <!-- Styles -->
     <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
     <!-- Skip Link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
-    
+
     <!-- Navigation (copy from existing pages) -->
     <nav class="site-nav">...</nav>
-    
+
     <!-- Main Content -->
     <main id="main-content">
         <!-- Your content here -->
     </main>
-    
+
     <!-- Footer (copy from existing pages) -->
     <footer class="farm-footer">...</footer>
-    
+
     <script src="../../assets/js/main.js"></script>
 </body>
 </html>
@@ -348,11 +348,9 @@ Internet Explorer is not supported.
 ## Need Help?
 
 - Check INSTALLATION.md for setup help
-- Review the TODO.md for planned features
 - Check browser console (F12) for any errors
 
 ---
 
 **Last Updated:** January 2025
 **Version:** 1.0.0
-

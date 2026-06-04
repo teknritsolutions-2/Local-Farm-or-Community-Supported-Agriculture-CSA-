@@ -1,17 +1,6 @@
-/* =============================================================================
-   PURE FIELDS - DARK MODE STYLESHEET
-   =============================================================================
 
-   Project: Local Farm & Community Supported Agriculture (CSA) Website
-   Description: Dark mode overrides extracted from the main stylesheet
-   Version: 1.0.0
-================================================================================ */
 
-/* -----------------------------------------------------------------------------
-   Dark Mode Skeleton Styles
-   -----------------------------------------------------------------------------
-   Adjust skeleton colors for dark mode.
------------------------------------------------------------------------------- */
+
 
 html.dark .skeleton {
     background: linear-gradient(
@@ -34,9 +23,7 @@ html.dark .loading-spinner {
 }
 
 
-/* =============================================================================
-   DARK MODE STYLES
-================================================================================ */
+
 
 html.dark {
     --bg-light: #0b0f14;
@@ -314,19 +301,19 @@ html.dark .index-page .membership-card::before {
 }
 
 html.dark .index-page .membership-card:nth-child(1) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-selection.jpg");
+    background-image: url("../../assets/images/home-membership-selection.jpg");
 }
 
 html.dark .index-page .membership-card:nth-child(2) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-delivery.jpg");
+    background-image: url("../../assets/images/home-membership-delivery.jpg");
 }
 
 html.dark .index-page .membership-card:nth-child(3) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-harvest.jpg");
+    background-image: url("../../assets/images/home-membership-harvest.jpg");
 }
 
 html.dark .index-page .membership-card:nth-child(4) {
-    background-image: url("../../assets/images/Index page imgs/home-membership-dashboard.jpg");
+    background-image: url("../../assets/images/home-membership-dashboard.jpg");
 }
 
 html.dark .index-page .membership-card__step {
@@ -393,7 +380,7 @@ html.dark textarea::placeholder {
 html.dark .contact-form-container,
 html.dark .auth-card,
 html.dark .dashboard-card {
-    /* background-color removed for better dark mode appearance */
+
     color: var(--text-primary);
     border-color: var(--border-light);
 }
@@ -532,19 +519,19 @@ html.dark .products-page .catalog-season-card {
 }
 
 html.dark .products-page .catalog-season-card:nth-child(1) {
-    background-image: url("../../assets/images/Products imgs/pexels-liisbet-luup-121486327-34599045.jpg");
+    background-image: url("../../assets/images/pexels-liisbet-luup-121486327-34599045.jpg");
 }
 
 html.dark .products-page .catalog-season-card:nth-child(2) {
-    background-image: url("../../assets/images/Products imgs/pexels-josh-hild-1270765-17564944.jpg");
+    background-image: url("../../assets/images/pexels-josh-hild-1270765-17564944.jpg");
 }
 
 html.dark .products-page .catalog-season-card:nth-child(3) {
-    background-image: url("../../assets/images/Products imgs/pexels-nc-farm-bureau-mark-2255920.jpg");
+    background-image: url("../../assets/images/pexels-nc-farm-bureau-mark-2255920.jpg");
 }
 
 html.dark .products-page .catalog-season-card:nth-child(4) {
-    background-image: url("../../assets/images/Products imgs/pexels-liisbet-luup-121486327-34599045.jpg");
+    background-image: url("../../assets/images/pexels-liisbet-luup-121486327-34599045.jpg");
 }
 
 html.dark .products-page .catalog-season-card--active {

@@ -1,8 +1,4 @@
-/* =============================================================================
-   DASHBOARD LAYOUT
-   Purpose: Shared layout for admin and user dashboards with a dedicated
-   sidebar, compact sticky header, and card-based workspace.
-============================================================================= */
+
 
 body.dashboard-page {
     --dashboard-bg: radial-gradient(circle at top left, rgba(255, 255, 255, 0.18), transparent 24%),
